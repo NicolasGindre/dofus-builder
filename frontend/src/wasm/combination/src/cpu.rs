@@ -90,101 +90,67 @@ pub fn best_combo_cpu_impl(
     // let mut best_idx = idx.clone();
     let mut heap: BinaryHeap<Reverse<BuildResult>> = BinaryHeap::new();
 
-    // panoply counters reused across iterations, we reset only touched ones
-    let pcount_len = pan.bonus.len();
-    let mut pcount = vec![0u8; pcount_len];
-    // let mut pcount: Box<[u8]> = vec![0u8; pcount_len].into_boxed_slice(); // slower performances
+    if n == 0 {
+        return Err(JsValue::from_str("no categories"));
+    }
+    let last = n - 1;
+    let mut pcount = vec![0u8; pan.bonus.len()];
+    let mut active: Vec<usize> = Vec::with_capacity(16); // panoplies with 2+ pieces
+    let mut reqs: Vec<&Requirement> = Vec::with_capacity(n); // all but the panoply one
+    let mut restricted = 0u32; // items needing at most one panoply
+    let mut prefix = vec![pre_stats.clone(); n]; // prefix[d] = stats before slot d
+    let mut build_stats = pre_stats.clone();
+    let mut changed = 0; // first slot to (re)apply
 
-    let mut touched: Vec<usize> = Vec::with_capacity(8);
-    // let mut touched: SmallVec<[usize; 4]> = SmallVec::new(); // slower performances
-
-
-    loop {
-        // let mut build_stats = Stats::default();
-        let mut build_stats = pre_stats.clone();
-        // let mut build_stats = pre_stats; // seems slower
-
-        // reset only touched counters
-        for &pid in &touched { pcount[pid] = 0; }
-        touched.clear();
-
-        for (ci, &ii) in idx.iter().enumerate() {
-            let item = &items[ci][ii];
-
-            build_stats += &item.stats;
-
-            // log(format!("item.pan_sparse: {:?}", item.pan_sparse));
-
-            // add sparse panoply counts
+    'search: loop {
+        for d in changed..n {
+            let item = &items[d][idx[d]];
             for &(pid, c) in &item.pan_sparse {
-                if pcount[pid] == 0 {
-                    touched.push(pid);
-                }
-                pcount[pid] = pcount[pid].saturating_add(c);
+                let old = pcount[pid];
+                pcount[pid] = old + c;
+                if old < 2 && old + c >= 2 { active.push(pid); }
+            }
+            match &item.requirement {
+                Some(Requirement::PanopliesBonusLessThan { .. }) => restricted += 1,
+                Some(req) => reqs.push(req),
+                None => {}
+            }
+            if d < last {
+                let (lo, hi) = prefix.split_at_mut(d + 1);
+                hi[0].clone_from(&lo[d]);
+                hi[0] += &item.stats;
             }
         }
-        // log(format!("touched: {:?}", touched));
 
-        // add panoply bonuses (array lookups only)
-        // let mut panoplies_bonus: usize = 0;
-        let mut active_panoplies = 0u32;
-
-        for &pid in &touched {
-            let count = pcount[pid] as usize;
-            // log(format!("count pano items: {:?}", count));
-            if count > 1 {
-                let pano_stats = &pan.bonus[pid];
-                // let idx = count.min(pano_stats.len()) - 1; // clamp
-                build_stats += &pano_stats[count - 1];
-
-                // panoplies_bonus += count.saturating_sub(1);
-                active_panoplies += 1;
+        let mut skip_build = restricted > 0 && active.len() > 1;
+        if !skip_build {
+            build_stats.clone_from(&prefix[last]);
+            build_stats += &items[last][idx[last]].stats;
+            for &pid in &active {
+                build_stats += &pan.bonus[pid][pcount[pid] as usize - 1];
             }
-        }
-        // log(format!("panoplies_bonus: {:?}", panoplies_bonus));
 
-        if let Some(pid_momore) = pano_cire_momore_pid {
-            if touched.contains(&pid_momore) {
-                let count = *pcount.get(pid_momore).unwrap_or(&0);
-                if count >= 2 {
-                    match count {
-                        2 => {
-                            if build_stats.mp > 4.0 { build_stats.mp = 4.0; }
-                            if build_stats.range > 4.0 { build_stats.range = 4.0; }
-                            if build_stats.summon > 4.0 { build_stats.summon = 4.0; }
-                        }
-                        3 | 4 | 5 => {
-                            if build_stats.mp > 3.0 { build_stats.mp = 3.0; }
-                            if build_stats.range > 3.0 { build_stats.range = 3.0; }
-                            if build_stats.summon > 3.0 { build_stats.summon = 3.0; }
-                        }
-                        6.. => {
-                            if build_stats.mp > 2.0 { build_stats.mp = 2.0; }
-                            if build_stats.range > 2.0 { build_stats.range = 2.0; }
-                            if build_stats.summon > 2.0 { build_stats.summon = 2.0; }
-                        }
-                        _ => {}
-                    }
-                }
+            if let Some(pid) = pano_cire_momore_pid {
+                let cap = match pcount[pid] {
+                    0 | 1 => f32::INFINITY,
+                    2 => 4.0,
+                    3..=5 => 3.0,
+                    _ => 2.0,
+                };
+                if build_stats.mp > cap { build_stats.mp = cap; }
+                if build_stats.range > cap { build_stats.range = cap; }
+                if build_stats.summon > cap { build_stats.summon = cap; }
             }
-        }
-        // log(format!("build_stats: {:?}", build_stats));
-        
-        let mut skip_build = false;
 
-        for (category_i, &item_i) in idx.iter().enumerate() {
-            let item = &items[category_i][item_i];
-
-            // log(format!("item.requirement: {:?}", item.requirement));
-
-            if let Some(req) = &item.requirement {
+            for &req in &reqs {
                 match req {
-                    Requirement::PanopliesBonusLessThan { value } => {
-                        if active_panoplies > 1 {
-                            skip_build = true;
-                            break;
-                        }
-                    }
+                    Requirement::PanopliesBonusLessThan { .. } => {}
+                    // Requirement::PanopliesBonusLessThan { value } => {
+                    //     if active_panoplies > 1 {
+                    //         skip_build = true;
+                    //         break;
+                    //     }
+                    // }
                     Requirement::ApLessThan { value } => {
                         if build_stats.ap >= *value {
                             build_stats.ap = *value - 1.0;
@@ -226,15 +192,14 @@ pub fn best_combo_cpu_impl(
                 }
             }
         }
-        let build_value;
-        if skip_build {
-            build_value = 0.0;
+        let build_value = if skip_build {
+            0.0
         } else {
-            build_value = build_stats.value(&weights, &min_stats, &max_stats);
-            // build_value = build_stats.value(&weights, &min_adj, &max_adj);
-        }
+            build_stats.value(&weights, &min_stats, &max_stats)
+        };
 
-        if heap.len() < 500 || build_value > lowest_best_value {
+        if !skip_build && (heap.len() < 500 || build_value > lowest_best_value) {
+        // if heap.len() < 500 || build_value > lowest_best_value {
             let ids_resp: Vec<String> = idx
                 .iter()
                 .enumerate()
@@ -259,20 +224,26 @@ pub fn best_combo_cpu_impl(
             }
         }
 
-        // increment mixed-radix counter
-        let mut k = n as isize - 1;
-        while k >= 0 {
-            let kk = k as usize;
-            idx[kk] += 1;
-            if idx[kk] < items[kk].len() {
-                break;
+        let mut k = last;
+        loop {
+            let item = &items[k][idx[k]];
+            for &(pid, c) in item.pan_sparse.iter().rev() {
+                let old = pcount[pid];
+                pcount[pid] = old - c;
+                if old >= 2 && old - c < 2 { active.pop(); }
             }
-            idx[kk] = 0;
+            match &item.requirement {
+                Some(Requirement::PanopliesBonusLessThan { .. }) => restricted -= 1,
+                Some(_) => { reqs.pop(); }
+                None => {}
+            }
+            idx[k] += 1;
+            if idx[k] < items[k].len() { break; }
+            idx[k] = 0;
+            if k == 0 { break 'search; }
             k -= 1;
         }
-        if k < 0 {
-            break;
-        }
+        changed = k;
     }
 
     // let names: Vec<String> = best_idx

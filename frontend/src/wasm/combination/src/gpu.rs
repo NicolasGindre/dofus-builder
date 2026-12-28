@@ -248,7 +248,8 @@ fn main(@builtin(global_invocation_id) gid: vec3<u32>) {
         pcount[p] = 0u;
     }
 
-    var panoplies_bonus: u32 = 0u;
+    // var panoplies_bonus: u32 = 0u;
+    var active_panoplies: u32 = 0u;
 
     // Accumulate item stats & panoply counts
     for (var c: u32 = 0u; c < params.num_categories; c = c + 1u) {
@@ -275,7 +276,8 @@ fn main(@builtin(global_invocation_id) gid: vec3<u32>) {
     for (var pid: u32 = 0u; pid < params.num_panoplies; pid = pid + 1u) {
         let count = pcount[pid];
         if (count > 1u) {
-            panoplies_bonus = panoplies_bonus + (count - 1u);
+            // panoplies_bonus = panoplies_bonus + (count - 1u);
+            active_panoplies = active_panoplies + 1u;
 
             let len = u32_at(params.off_pan_bonus_len, pid);
             if (len > 0u) {
@@ -334,8 +336,9 @@ fn main(@builtin(global_invocation_id) gid: vec3<u32>) {
         let v2 = f32_at(params.off_item_req_v2, base_item);
 
         if (kind == 1u) {
-            let thr = u32(v1);
-            if (panoplies_bonus >= thr) {
+            // let thr = u32(v1);
+            // if (panoplies_bonus >= thr) {
+            if (active_panoplies > 1u) {
                 skip = true;
                 break;
             }

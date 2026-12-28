@@ -24,8 +24,8 @@ import { buildsFromIds } from "./build";
 import type { Mode } from "../workers/orchestrator";
 
 let init = false;
-const itemsVersionDisplayed = "v3.6.12.6";
-const itemsVersion = itemsVersionDisplayed + ".4";
+const itemsVersionDisplayed = "v3.8.4.9";
+const itemsVersion = itemsVersionDisplayed + ".1";
 
 // let last = performance.now();
 // setInterval(() => {
