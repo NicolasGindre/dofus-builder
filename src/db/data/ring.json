@@ -700,7 +700,6 @@
     "level": 59,
     "category": "ring",
     "subCategory": "ring",
-    "criterions": "PG=3",
     "stats": {
       "chance": 40,
       "prospecting": 15,
@@ -1238,7 +1237,6 @@
     "level": 84,
     "category": "ring",
     "subCategory": "ring",
-    "criterions": "PG=3",
     "stats": {
       "vitality": 40,
       "chance": 30,
@@ -8608,11 +8606,11 @@
         "es": "Puntualidad de Henual"
       },
       "description": {
-        "fr": "Ponctualité d'Henual :\n• Lorsque le porteur subit une tentative de retrait de PA ou de PM, il est téléporté à sa position précédente, une fois maximum pour chaque type de retrait.",
-        "en": "Henual's Punctuality:\n• When the bearer suffers an attempted AP or MP removal, they are teleported to their previous position up to one time for each type of removal.",
-        "pt": "Pontualidade de Henual:\n• Ao sofrer uma tentativa de retirada de PA ou de PM, o portador é teletransportado para sua posição anterior, no máximo uma vez para cada tipo de retirada.",
-        "de": "Henuals Pünktlichkeit:\n• Wenn ein Gegner versucht, dem Träger AP oder BP zu entziehen, wird er auf seine vorherige Position zurückteleportiert, und zwar höchstens einmal pro Entzugsart.",
-        "es": "Puntualidad de Henual:\n• Cuando el portador sufre un intento de retirada de PA o PM, es teletransportado a su posición anterior, una vez como máximo por cada tipo de retirada."
+        "fr": "{{spell,31862,1::Ponctualité d'Henual}} :\n• Le porteur gagne 1 PA lorsqu'il est téléporté, se téléporte ou échange de position (1 fois par tour).\n• S'il n'a rien subi au tour précédent, il est téléporté à sa position précédente au début de son tour.",
+        "en": "{{spell,31862,1::Henual's Punctuality}}:\n• The bearer gains 1 AP when they teleport, are teleported, or switch places (1 time per turn).\n• If the bearer didn't suffer anything on the previous turn, they are teleported to their previous position at the start of their turn.",
+        "pt": "{{spell,31862,1::Pontualidade de Henual}}:\n• O portador ganha 1 PA quando é teletransportado, se teletransporta ou troca de posição (1 vez por turno).\n• Se ele não tiver sofrido nada no turno anterior, é teletransportado para sua posição anterior no início do seu turno.",
+        "de": "{{spell,31862,1::Henuals Pünktlichkeit}}:\n• Der Träger erhält 1 AP, wenn er teleportiert wird, sich selbst teleportiert oder die Position tauscht (1 Mal pro Runde).\n• Wurde er in der vorherigen Runde weder zur Teleportation noch zum Positionstausch gezwungen, wird er auf seine vorherige Position zu Beginn seiner Runde teleportiert.",
+        "es": "{{spell,31862,1::Puntualidad de Henual}}:\n• El portador gana 1 PA cuando es teletransportado, se teletransporta o intercambia de posición (1 vez por turno).\n• Si no ha sufrido nada en el turno anterior, se teletransporta a su anterior posición al principio de su turno."
       }
     }
   },
@@ -9195,6 +9193,147 @@
       "earthResistPer": 10,
       "dodge": 6,
       "pushbackDamage": 10
+    }
+  },
+  "Yf": {
+    "id": "Yf",
+    "idDofusDB": 34702,
+    "idDofusBook": 34702,
+    "name": {
+      "fr": "Brassard rouillé",
+      "en": "Rusty Armband",
+      "pt": "Braçadeira Enferrujada",
+      "de": "Rostige Armschiene",
+      "es": "Brazalete oxidado"
+    },
+    "level": 9,
+    "panoply": "8v",
+    "category": "ring",
+    "subCategory": "ring",
+    "stats": {
+      "summon": 1
+    }
+  },
+  "Yg": {
+    "id": "Yg",
+    "idDofusDB": 34703,
+    "idDofusBook": 34703,
+    "name": {
+      "fr": "Bague corrodée",
+      "en": "Corroded Ring",
+      "pt": "Anel Corroído",
+      "de": "Korrodierter Ring",
+      "es": "Anillo corroído"
+    },
+    "level": 10,
+    "panoply": "8v",
+    "category": "ring",
+    "subCategory": "cloak",
+    "stats": {
+      "range": 1
+    }
+  },
+  "Y2": {
+    "id": "Y2",
+    "idDofusDB": 34720,
+    "idDofusBook": 34720,
+    "name": {
+      "fr": "Sceau des Charbosaures",
+      "en": "Charcosaur Seal",
+      "pt": "Selo dos Carvossauros",
+      "de": "Siegel der Kohlensaurier",
+      "es": "Sello de carbosaurio"
+    },
+    "level": 13,
+    "panoply": "8t",
+    "category": "ring",
+    "subCategory": "ring",
+    "stats": {
+      "vitality": 15,
+      "initiative": 100,
+      "fireResistPer": 3,
+      "waterResistPer": -3
+    }
+  },
+  "Y3": {
+    "id": "Y3",
+    "idDofusDB": 34726,
+    "idDofusBook": 34726,
+    "name": {
+      "fr": "Alliance Mandragon",
+      "en": "Salamandrake Ring",
+      "pt": "Aliança Mandragão",
+      "de": "Drachaunen-Trauring",
+      "es": "Alianza de mandragón"
+    },
+    "level": 23,
+    "panoply": "8q",
+    "category": "ring",
+    "subCategory": "ring",
+    "stats": {
+      "vitality": 25,
+      "damage": 2,
+      "earthResistPer": 3,
+      "airResistPer": -3
+    }
+  },
+  "XF": {
+    "id": "XF",
+    "idDofusDB": 34738,
+    "idDofusBook": 34738,
+    "name": {
+      "fr": "Sceau de Guira",
+      "en": "Guira Seal",
+      "pt": "Selo de Guira",
+      "de": "Guiras Siegel",
+      "es": "Sello de Guira"
+    },
+    "level": 200,
+    "panoply": "8w",
+    "category": "ring",
+    "subCategory": "ring",
+    "stats": {
+      "vitality": 250,
+      "intelligence": 40,
+      "wisdom": 25,
+      "power": 40,
+      "criticalChance": 4,
+      "prospecting": 10,
+      "earthResistPer": 6,
+      "airResistPer": 6,
+      "apResist": 15,
+      "mpResist": -15,
+      "criticalDamage": 15
+    }
+  },
+  "XL": {
+    "id": "XL",
+    "idDofusDB": 34744,
+    "idDofusBook": 34744,
+    "name": {
+      "fr": "Alliance de Ninma",
+      "en": "Ninma Ring",
+      "pt": "Aliança de Ninma",
+      "de": "Ninmas Reif",
+      "es": "Alianza de Ninma"
+    },
+    "level": 200,
+    "panoply": "8y",
+    "category": "ring",
+    "subCategory": "ring",
+    "stats": {
+      "vitality": 250,
+      "strength": 40,
+      "wisdom": 25,
+      "power": 40,
+      "criticalChance": 5,
+      "earthDamage": 8,
+      "prospecting": 10,
+      "initiative": 300,
+      "fireResistPer": 6,
+      "waterResistPer": 6,
+      "dodge": 15,
+      "lock": -15
     }
   }
 }

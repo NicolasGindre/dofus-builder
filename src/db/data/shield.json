@@ -1533,11 +1533,11 @@
         "es": "Rectitud de Fallanster"
       },
       "description": {
-        "fr": "Droiture de Fallanster :\n• Lorsque le porteur termine son tour en ligne de vue d'un ennemi, il pose un glyphe-aura dans un carré de taille 1 qui réduit les dommages subis par les alliés de 10% jusqu'au début de son prochain tour. Le glyphe est dissipé au prochain tour ou s'il est déplacé.",
-        "en": "Fallanster's Rectitude:\n• When the bearer ends their turn in an enemy's line of sight, they place a glyph-aura in a 1-cell square, which reduces the damage suffered by allies by 10% until the start of the bearer's next turn. The glyph disappears on the next turn or if it is moved.",
-        "pt": "Retidão de Fallanster:\n• Ao terminar seu turno na linha de visão de um inimigo, o portador coloca um glifo-aura em um quadrado de tamanho 1 que reduz os danos sofridos pelos aliados em 10% até o começo do próximo turno. O glifo desaparece no próximo turno ou ao ser movido.",
-        "de": "Rechtschaffenheit von Fallanster:\n• Wenn der Träger seine Runde in Sichtlinie eines Gegners beendet, platziert er eine Aura-Glyphe in einem quadratischen Bereich der Größe 1, die den von Verbündeten erlittenen Schaden bis zu Beginn seiner nächsten Runde um 10 % verringert. Die Glyphe verschwindet in der nächsten Runde oder wenn sie wegbewegt wird.",
-        "es": "Rectitud de Fallanster:\n• Cuando el portador termina su turno en línea de visión de un enemigo, coloca un glifo aura en un cuadrado de tamaño 1 que reduce el daño recibido por los aliados en un 10% hasta el inicio de su siguiente turno. El glifo se disipa en el siguiente turno o si es desplazado."
+        "fr": "{{spell,11358,1::Droiture de Fallanster}} :\n• Lorsque le porteur termine son tour en ligne de vue d'un ennemi, il pose un glyphe-aura dans un carré de taille 1 qui réduit les dommages subis par les alliés de 10% jusqu'au début de son prochain tour (cumulable 1 fois). Le glyphe est dissipé au prochain tour ou s'il est déplacé.",
+        "en": "{{spell,11358,1::Fallanster's Rectitude}}:\n• When the bearer ends their turn in an enemy's line of sight, they place a glyph-aura in a 1-cell square, which reduces the damage suffered by allies by 10% until the start of the bearer's next turn (stackable 1 time). The glyph disappears on the next turn or if it is moved.",
+        "pt": "{{spell,11358,1::Retidão de Fallanster}}:\n• Ao terminar seu turno na linha de visão de um inimigo, o portador coloca um glifo-aura em um quadrado de tamanho 1 que reduz os danos sofridos pelos aliados em 10% até o começo do próximo turno (acumula até 1 vez). O glifo desaparece no próximo turno ou ao ser movido.",
+        "de": "{{spell,11358,1::Rechtschaffenheit von Fallanster}}:\n• Wenn der Träger seine Runde in Sichtlinie eines Gegners beendet, platziert er eine Aura-Glyphe in einem quadratischen Bereich der Größe 1, die den von Verbündeten erlittenen Schaden bis zu Beginn seiner nächsten Runde um 10 % verringert (1-mal kumulierbar). Die Glyphe verschwindet in der nächsten Runde oder wenn sie wegbewegt wird.",
+        "es": "{{spell,11358,1::Rectitud de Fallanster}}:\n• Cuando el portador termina su turno en línea de visión de un enemigo, coloca un glifo aura en un cuadrado de tamaño 1 que reduce los daños recibidospor los aliados en un 10% hasta el inicio de su siguiente turno (acumulable 1 vez). El glifo se disipa en el siguiente turno o si es desplazado."
       }
     }
   },
@@ -1575,11 +1575,11 @@
         "es": "Burlador de la Muerte"
       },
       "description": {
-        "fr": "Trompe-la-Mort :\n• Lorsque le porteur a plus de 50% de sa vie, ses dommages finaux sont augmentés de 7%, mais il perd 10% de sa vie à chaque début de tour.\n• Lorsqu'il a moins de 50% de sa vie, les dommages qu'il subit sont réduits de 20%.",
-        "en": "Death-Defying:\n• When the bearer has more than 50% health, their final damage is increased by 7%, but they lose 10% of their health at the start of each turn.\n• When they have less than 50% HP, the damage taken is reduced by 20%.",
-        "pt": "Engana-a-Morte:\n• Quando o portador tem mais de 50% de vida, seus danos finais aumentam em 7%, mas ele perde 10% da vida no começo de cada turno.\n• Quando ele tem menos de 50% de sua vida, os danos que ele sofre são reduzidos em 20%.",
-        "de": "Todesverachter:\n• Wenn der Träger mehr als 50 % seiner Lebenspunkte hat, erhöht sich sein Endschaden um 7 %. Dafür verliert er zu Beginn jeder Runde 10 % seiner LP.\n• Wenn er weniger als 50 % seiner Lebenspunkte hat, verringert sich der Schaden, den er erleidet, um 20 %.",
-        "es": "Burlador de la Muerte:\n• Cuando el portador tiene más de un 50% de vida, sus daños finales aumentan un 7%, pero pierde un 10% de su vida al principio de cada turno.\n• Cuando tiene menos del 50% de su vida, los daños que sufre se reducen un 20%."
+        "fr": "{{spell,11359,1::Trompe-la-Mort}} :\n• Lorsque le porteur a plus de 50% de sa vie, ses dommages finaux sont augmentés de 7%, mais il perd 10% de sa vie à chaque début de tour.\n• Lorsqu'il a moins de 50% de sa vie, les dommages qu'il subit sont réduits de 20%.",
+        "en": "{{spell,11359,1::Death-Defying}}:\n• When the bearer has more than 50% health, their final damage is increased by 7%, but they lose 10% of their health at the start of each turn.\n• When they have less than 50% health, the damage they suffer is reduced by 20%.",
+        "pt": "{{spell,11359,1::Engana-a-Morte}}:\n• Quando o portador tem mais de 50% de vida, seus danos finais aumentam em 7%, mas ele perde 10% da vida no começo de cada turno.\n• Quando ele tem menos de 50% da vida, os danos que ele sofre são reduzidos em 20%.",
+        "de": "{{spell,11359,1::Todesverachter}}:\n• Wenn der Träger mehr als 50 % seiner Lebenspunkte hat, erhöht sich sein Endschaden um 7 %. Dafür verliert er zu Beginn jeder Runde 10 % seiner LP.\n• Wenn er weniger als 50 % seiner Lebenspunkte hat, verringert sich der Schaden, den er erleidet, um 20 %.",
+        "es": "{{spell,11359,1::Burlador de la Muerte}}:\n• Cuando el portador tiene más de un 50% de vida, sus daños finales aumentan un 7%, pero pierde un 10% de su vida al principio de cada turno.\n• Cuando tiene menos del 50% de su vida, los daños que sufre se reducen un 20%."
       }
     }
   },
@@ -1967,8 +1967,8 @@
       "agility": 35,
       "wisdom": 25,
       "criticalChance": 5,
-      "criticalResist": 20,
       "pushbackDamage": 15,
+      "criticalResist": 20,
       "pushbackResist": 20
     }
   },
@@ -2417,9 +2417,7 @@
       "range": 1,
       "reflect": 50,
       "lock": -30,
-      "criticalResist": -20,
-      "rangedResistPer": 4,
-      "meleeResistPer": -3
+      "rangedResistPer": 4
     },
     "specialEffect": {
       "name": {
@@ -2430,11 +2428,11 @@
         "es": "Reflejo Cegador"
       },
       "description": {
-        "fr": "Reflet Aveuglant :\n• Le porteur réduit et renvoie 75% des dommages initiaux de la première attaque alliée subie à l'ennemi le plus proche de lui dans sa ligne de vue (une fois par tour).\n• À chaque fin de tour, il retire 4 de Portée pendant 1 tour à tous les ennemis dans sa ligne de vue et les dévoile s'ils sont invisibles (cumulable 1 fois).",
-        "en": "Blinding Reflection:\n• The bearer reduces and reflects 75% of initial damage from the first allied attack suffered onto the enemy closest to them in their line of sight (once per turn).\n• At the end of each turn, the bearer removes 4 Range from all enemies in their line of sight for 1 turn and reveals them if they are Invisible (stackable 1 time).",
-        "pt": "Reflexo Cegante:\n• O portador reduz e reflete 75% dos danos iniciais do primeiro ataque aliado sofrido ao inimigo mais próximo dele em sua linha de visão (uma vez por turno).\n• No fim de cada turno, ele retira 4 de alcance durante 1 turno de todos os inimigos em sua linha de visão e os revela se eles estiverem invisíveis (acumula até 1 vez).",
-        "de": "Blendende Spiegelung:\n• Der Träger verringert den anfänglichen Schaden des ersten von einem Verbündeten erlittenen Angriffs und wirft 75 % dieses Schadens auf den nächsten Gegner in seiner Sichtlinie zurück (einmal pro Runde).\n• Am Ende jeder Runde entzieht er allen Gegnern in seiner Sichtlinie 1 Runde lang 4 Reichweite und macht sie sichtbar, wenn sie unsichtbar sind (1-mal kumulierbar).",
-        "es": "Reflejo Cegador:\n• El portador reduce y devuelve el 75% de los daños iniciales del primer ataque aliado sufrido al enemigo más cercano en la línea de visión del portador (una vez por turno).\n• Al final de cada turno, retira 4 de alcance durante 1 turno a todos los enemigos en su línea de visión y los revela si están invisibles (acumulable 1 vez)."
+        "fr": "{{spell,31857,1::Reflet Aveuglant}} :\n• Le porteur réduit et renvoie 75% des dommages initiaux de la première attaque alliée subie à l'ennemi le plus proche de lui dans sa ligne de vue (une fois par tour).\n• À chaque fin de tour, il retire 4 de Portée pendant 1 tour à tous les ennemis dans sa ligne de vue et les dévoile s'ils sont invisibles (cumulable 1 fois).",
+        "en": "{{spell,31857,1::Blinding Reflection}}:\n• The bearer reduces and reflects 75% of initial damage from the first allied attack suffered onto the enemy closest to them in their line of sight (once per turn).\n• At the end of each turn, the bearer removes 4 Range from all enemies in their line of sight for 1 turn and reveals them if they are Invisible (stackable 1 time).",
+        "pt": "{{spell,31857,1::Reflexo Cegante}}:\n• O portador reduz e reflete 75% dos danos iniciais do primeiro ataque aliado sofrido ao inimigo mais próximo dele em sua linha de visão (uma vez por turno).\n• No fim de cada turno, ele retira 4 de alcance durante 1 turno de todos os inimigos em sua linha de visão e os revela se eles estiverem invisíveis (acumula até 1 vez).",
+        "de": "{{spell,31857,1::Blendende Spiegelung}}:\n• Der Träger verringert den anfänglichen Schaden des ersten von einem Verbündeten erlittenen Angriffs und wirft 75 % dieses Schadens auf den nächsten Gegner in seiner Sichtlinie zurück (einmal pro Runde).\n• Am Ende jeder Runde entzieht er allen Gegnern in seiner Sichtlinie 1 Runde lang 4 Reichweite und macht sie sichtbar, wenn sie unsichtbar sind (1-mal kumulierbar).",
+        "es": "{{spell,31857,1::Reflejo Cegador}}:\n• El portador reduce y devuelve el 75% de los daños iniciales del primer ataque aliado sufrido al enemigo más cercano en la línea de visión del portador (una vez por turno).\n• Al final de cada turno, retira 4 de alcance durante 1 turno a todos los enemigos en su línea de visión y los revela si están invisibles (acumulable 1 vez)."
       }
     }
   },
@@ -2819,6 +2817,129 @@
       "intelligence": 20,
       "chance": 20,
       "agility": 20
+    }
+  },
+  "Yl": {
+    "id": "Yl",
+    "idDofusDB": 34700,
+    "idDofusBook": 34700,
+    "name": {
+      "fr": "Hoplon ébréché",
+      "en": "Chipped Hoplon",
+      "pt": "Hóplon Lascado",
+      "de": "Schartiger Rundschild",
+      "es": "Hoplon mellado"
+    },
+    "level": 3,
+    "panoply": "8v",
+    "category": "shield",
+    "subCategory": "shield",
+    "stats": {
+      "lock": 5
+    }
+  },
+  "Y8": {
+    "id": "Y8",
+    "idDofusDB": 34723,
+    "idDofusBook": 34723,
+    "name": {
+      "fr": "Pelta des Zéphyvernes",
+      "en": "Zephyvern Escutcheon",
+      "pt": "Pelta dos Zefiverns",
+      "de": "Tatzephyrwurm-Pelta",
+      "es": "Pelta de cefiverno"
+    },
+    "level": 18,
+    "panoply": "8r",
+    "category": "shield",
+    "subCategory": "shield",
+    "stats": {
+      "vitality": 20,
+      "airResistPer": 3,
+      "earthResistPer": -3,
+      "dodge": 4
+    }
+  },
+  "Y7": {
+    "id": "Y7",
+    "idDofusDB": 34728,
+    "idDofusBook": 34728,
+    "name": {
+      "fr": "Psyché Prismantique",
+      "en": "Prismancient Psyche",
+      "pt": "Psiquê Prismantiga",
+      "de": "Prismantischer Standspiegel",
+      "es": "Psiquis prismántica"
+    },
+    "level": 31,
+    "panoply": "8s",
+    "category": "shield",
+    "subCategory": "shield",
+    "stats": {
+      "vitality": 20,
+      "range": 1,
+      "earthResist": 6,
+      "fireResist": 6,
+      "waterResist": 6,
+      "airResist": 6
+    }
+  },
+  "XI": {
+    "id": "XI",
+    "idDofusDB": 34741,
+    "idDofusBook": 34741,
+    "name": {
+      "fr": "Pelta d'Elil",
+      "en": "Elil Escutcheon",
+      "pt": "Pelta de Elil",
+      "de": "Elils Pelta",
+      "es": "Pelta de Elil"
+    },
+    "level": 200,
+    "panoply": "8x",
+    "category": "shield",
+    "subCategory": "shield",
+    "stats": {
+      "vitality": 300,
+      "agility": 40,
+      "wisdom": 40,
+      "power": 40,
+      "criticalChance": 5,
+      "prospecting": 15,
+      "fireResistPer": 4,
+      "waterResistPer": 4,
+      "airResistPer": 12,
+      "earthResistPer": -6,
+      "pushbackDamage": 40
+    }
+  },
+  "XN": {
+    "id": "XN",
+    "idDofusDB": 34746,
+    "idDofusBook": 34746,
+    "name": {
+      "fr": "Psyché d'Utu",
+      "en": "Utu Psyche",
+      "pt": "Psiquê de Utu",
+      "de": "Utus Standspiegel",
+      "es": "Psiquis de Utu"
+    },
+    "level": 200,
+    "panoply": "8z",
+    "category": "shield",
+    "subCategory": "shield",
+    "stats": {
+      "vitality": 250,
+      "wisdom": 50,
+      "power": 50,
+      "range": 1,
+      "prospecting": 15,
+      "neutralResistPer": 4,
+      "earthResistPer": 4,
+      "fireResistPer": 4,
+      "waterResistPer": 4,
+      "airResistPer": 4,
+      "summon": -1
     }
   }
 }

@@ -189,7 +189,7 @@ function finaliseBuild(build: Build) {
             build.noCharStats,
             getPanoply(panoId).statsWithBonus[setNumber - 1]!,
         );
-        build.panopliesBonus += setNumber - 1;
+        build.panopliesBonus += Math.min(setNumber - 1, 1);
         if (pano.requirements) {
             build.requirements.push(...pano.requirements[setNumber - 1]!);
         }

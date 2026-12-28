@@ -754,7 +754,6 @@
     "level": 51,
     "category": "amulet",
     "subCategory": "amulet",
-    "criterions": "Ps=1&Pa>10",
     "stats": {
       "strength": 30,
       "power": 10,
@@ -5595,8 +5594,8 @@
       "fireResistPer": 8,
       "airResist": 20,
       "mpResist": 7,
-      "criticalResist": 15,
-      "pushbackDamage": 20
+      "pushbackDamage": 20,
+      "criticalResist": 15
     }
   },
   "Ov": {
@@ -7099,8 +7098,8 @@
       "prospecting": 15,
       "neutralResistPer": 7,
       "fireResistPer": 7,
-      "criticalResist": 20,
-      "pushbackDamage": 25
+      "pushbackDamage": 25,
+      "criticalResist": 20
     }
   },
   "a0": {
@@ -7994,9 +7993,9 @@
       "earthResistPer": 9,
       "fireResistPer": 9,
       "waterResistPer": -3,
+      "waterResist": -11,
       "dodge": 12,
-      "pushbackDamage": 30,
-      "waterResist": -11
+      "pushbackDamage": 30
     }
   },
   "T8": {
@@ -8082,7 +8081,7 @@
       "vitality": 500,
       "wisdom": 60,
       "power": 80,
-      "ap": 1,
+      "ap": 2,
       "range": -1,
       "heal": 30,
       "waterResistPer": 7,
@@ -8100,11 +8099,11 @@
         "es": "Amor de Helsefina"
       },
       "description": {
-        "fr": "Amour d'Helséphine :\n• Lorsque le porteur applique du bouclier ou occasionne des dommages en mêlée, il soigne ses alliés de 8% de leur vie à 3 cases ou moins autour de lui (une fois par tour).",
-        "en": "Helsephine's Love:\n• When the bearer applies shield or inflicts close-combat damage, they heal allies for 8% of their health within 3 cells or less around them (once per turn).",
-        "pt": "Amor de Helsefina:\n• Ao aplicar escudo ou infligir danos corpo a corpo, o portador cura 8% da vida dos aliados a até 3 células ao redor de si (uma vez por turno).",
-        "de": "Helsefines Liebe:\n• Wenn der Träger einen Schild wirkt oder Nahkampfschaden verursacht, heilt er Verbündete, die nicht weiter als 3 Felder von ihm entfernt sind, um 8 % ihrer LP (einmal pro Runde).",
-        "es": "Amor de Helsefina:\n• Cuando el portador aplica escudo o inflige daños cuerpo a cuerpo, cura a sus aliados en un 8% de su vida si están a 3 casillas o menos (una vez por turno)."
+        "fr": "{{spell,31861,1::Amour d'Helséphine}} :\n• Lorsque le porteur applique du bouclier ou occasionne des dommages en mêlée, il soigne ses alliés de 6% de leur vie à 3 cases ou moins autour de lui (une fois par type de déclenchement par tour).",
+        "en": "{{spell,31861,1::Helsephine's Love}}:\n• When the bearer applies shield or inflicts close-combat damage, they heal allies for 6% of their health within 3 cells or less around them (once per trigger type per turn).",
+        "pt": "{{spell,31861,1::Amor de Helsefina}}:\n• Ao aplicar escudo ou infligir danos corpo a corpo, o portador cura 6% da vida dos aliados a até 3 células ao redor de si (uma vez por tipo de acionamento por turno).",
+        "de": "{{spell,31861,1::Helsefines Liebe}}:\n• Wenn der Träger einen Schild wirkt oder Nahkampfschaden verursacht, heilt er Verbündete, die nicht weiter als 3 Felder von ihm entfernt sind, um 6 % ihrer LP (einmal pro Auslösungsart und pro Runde).",
+        "es": "{{spell,31861,1::Amor de Helsefina}}:\n• Cuando el portador aplica escudo o inflige daños cuerpo a cuerpo, cura a sus aliados un 6% de su vida si están a 3 casillas o menos a su alrededor (una vez por tipo de activación por turno)."
       }
     }
   },
@@ -8433,6 +8432,134 @@
       "prospecting": 15,
       "waterResistPer": 15,
       "criticalResist": -15
+    }
+  },
+  "Ym": {
+    "id": "Ym",
+    "idDofusDB": 34697,
+    "idDofusBook": 34697,
+    "name": {
+      "fr": "Torque terni",
+      "en": "Tarnished Torc",
+      "pt": "Torque Manchado",
+      "de": "Angelaufener Reif",
+      "es": "Torque deslustrado"
+    },
+    "level": 5,
+    "panoply": "8v",
+    "category": "amulet",
+    "subCategory": "amulet",
+    "stats": {
+      "wisdom": 15
+    }
+  },
+  "XW": {
+    "id": "XW",
+    "idDofusDB": 34725,
+    "idDofusBook": 34725,
+    "name": {
+      "fr": "Parure de Mandragon",
+      "en": "Salamandrake Finery",
+      "pt": "Adereço de Mandragão",
+      "de": "Drachaunen-Ziergewand",
+      "es": "Adorno de mandragón"
+    },
+    "level": 21,
+    "panoply": "8q",
+    "category": "amulet",
+    "subCategory": "amulet",
+    "stats": {
+      "vitality": 30,
+      "ap": 1,
+      "earthResistPer": 3,
+      "airResistPer": -3,
+      "lock": 4
+    }
+  },
+  "XZ": {
+    "id": "XZ",
+    "idDofusDB": 34731,
+    "idDofusBook": 34731,
+    "name": {
+      "fr": "Parure d'Ombrâme",
+      "en": "Umbranima Finery",
+      "pt": "Adereço de Sombralma",
+      "de": "Schmuck der Schattenseele",
+      "es": "Adorno de sombralma"
+    },
+    "level": 26,
+    "panoply": "8C",
+    "category": "amulet",
+    "subCategory": "amulet",
+    "stats": {
+      "vitality": 20,
+      "ap": 1,
+      "damage": 5,
+      "neutralResistPer": 4,
+      "earthResist": -4,
+      "fireResist": -4,
+      "waterResist": -4,
+      "airResist": -4
+    }
+  },
+  "XK": {
+    "id": "XK",
+    "idDofusDB": 34743,
+    "idDofusBook": 34743,
+    "name": {
+      "fr": "Parure de Ninma",
+      "en": "Ninma Finery",
+      "pt": "Adereço de Ninma",
+      "de": "Ninmas Schmuck",
+      "es": "Adorno de Ninma"
+    },
+    "level": 200,
+    "panoply": "8y",
+    "category": "amulet",
+    "subCategory": "amulet",
+    "stats": {
+      "vitality": 400,
+      "strength": 40,
+      "wisdom": 40,
+      "power": 60,
+      "criticalChance": 5,
+      "ap": 1,
+      "earthDamage": 18,
+      "prospecting": 15,
+      "initiative": 500,
+      "earthResistPer": 12,
+      "fireResistPer": 4,
+      "waterResistPer": 4,
+      "airResistPer": -6
+    }
+  },
+  "XQ": {
+    "id": "XQ",
+    "idDofusDB": 34749,
+    "idDofusBook": 34749,
+    "name": {
+      "fr": "Parure d'Eresh",
+      "en": "Eresh Finery",
+      "pt": "Adereço de Eresh",
+      "de": "Ereshs Schmuck",
+      "es": "Adorno de Eresh"
+    },
+    "level": 200,
+    "panoply": "8A",
+    "category": "amulet",
+    "subCategory": "amulet",
+    "stats": {
+      "vitality": 450,
+      "wisdom": 40,
+      "ap": 1,
+      "range": -1,
+      "summon": 1,
+      "damage": 15,
+      "prospecting": 15,
+      "dodge": 20,
+      "criticalResist": 30,
+      "rangedDamagePer": 6,
+      "meleeResistPer": 10
     }
   }
 }
