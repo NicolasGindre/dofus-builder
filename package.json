@@ -3,6 +3,9 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+  "deploy": "git checkout dist && git merge master && (cd frontend && bun run build) && git add frontend/dist -f && git commit --allow-empty -m \"deployment\" && git push origin dist && git checkout master && ssh -i ~/.ssh/oracle_key.key opc@158.178.202.25 'cd ~/dofus-builder && git pull origin dist && /usr/local/bin/bun install && sudo systemctl restart dofus'"
+  },
   "devDependencies": {
     "@types/bun": "latest",
     "prettier-plugin-svelte": "^3.4.0"
