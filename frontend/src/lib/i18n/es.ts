@@ -37,8 +37,8 @@ export default {
     showLess: "Mostrar menos",
 
     displayItems: "Mostrar Objetos",
-    panoBonusLessThan3: "Set equipados < 2",
-    panopliesBonus: "Set equipados",
+    panoBonusLessThan3: "Sets equipados < 2",
+    panopliesBonus: "Sets equipados",
 
     panoplies: "Sets",
     onlySelected: "Seleccionados",
