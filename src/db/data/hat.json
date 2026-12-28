@@ -4520,8 +4520,8 @@
       "prospecting": 20,
       "waterResistPer": 7,
       "neutralResist": 10,
-      "criticalResist": 10,
-      "pushbackDamage": -5
+      "pushbackDamage": -5,
+      "criticalResist": 10
     }
   },
   "Ji": {
@@ -5515,8 +5515,8 @@
       "dodge": -10,
       "apResist": -4,
       "mpResist": 6,
-      "criticalResist": 20,
-      "pushbackDamage": 15
+      "pushbackDamage": 15,
+      "criticalResist": 20
     }
   },
   "Mc": {
@@ -6427,8 +6427,8 @@
       "prospecting": 20,
       "waterResistPer": 10,
       "mpReduction": 7,
-      "criticalResist": 12,
-      "pushbackDamage": 12
+      "pushbackDamage": 12,
+      "criticalResist": 12
     }
   },
   "Sy": {
@@ -6457,8 +6457,8 @@
       "earthResistPer": 10,
       "dodge": -7,
       "apReduction": 7,
-      "criticalResist": 20,
-      "pushbackDamage": 25
+      "pushbackDamage": 25,
+      "criticalResist": 20
     }
   },
   "Q1": {
@@ -8429,6 +8429,7 @@
       "vitality": 400,
       "wisdom": 60,
       "power": 80,
+      "criticalChance": 10,
       "neutralDamage": 10,
       "earthDamage": 10,
       "fireDamage": 10,
@@ -8436,9 +8437,9 @@
       "airDamage": 10,
       "initiative": -200,
       "mpResist": 20,
-      "rangedResistPer": 10,
       "weaponDamagePer": 10,
-      "spellDamagePer": -5
+      "spellDamagePer": -5,
+      "rangedResistPer": 10
     },
     "specialEffect": {
       "name": {
@@ -8449,11 +8450,11 @@
         "es": "Rey Bajo la Montaña"
       },
       "description": {
-        "fr": "Roi sous la Montagne :\n• Lorsque le porteur effectue ou subit une tentative de retrait de PA ou PM, il gagne 2% de dommages finaux pendant 2 tours (cumulable 5 fois).\n• Les effets ne peuvent pas être déclenchés si le porteur est à la fois l'attaquant et la cible.",
-        "en": "King Under the Mountain:\n• When the bearer performs or suffers an attempted AP or MP removal, they gain 2% final damage for 2 turns (stackable 5 times).\n• The effects cannot be triggered if the bearer is both the attacker and the target.",
-        "pt": "Rei Debaixo da Montanha:\n• Ao realizar ou sofrer uma tentativa de retirada de PA ou PM, o portador ganha 2% de danos finais durante 2 turnos (acumula até 5 vezes).\n• Os efeitos não poderão ser acionados se o portador for, ao mesmo tempo, atacante e alvo.",
-        "de": "König unter dem Berg:\n• Wenn der Träger versucht, einem Gegner AP oder BP zu entziehen, oder ein Gegner dies bei ihm versucht, erhöht sich sein Endschaden 2 Runden lang um 2 % (5-mal kumulierbar).\n• Wenn der Träger sowohl der Angreifer als auch das Ziel ist, wird die Wirkung nicht ausgelöst.",
-        "es": "Rey Bajo la Montaña:\n• Cuando el portador realiza o sufre un intento de retirada de PA o PM, gana un 2% de daños finales durante 2 turnos (acumulable 5 veces).\n• Los efectos no pueden activarse si el portador es atacante y objetivo al mismo tiempo."
+        "fr": "{{spell,11360,1::Roi sous la Montagne}} :\n• Lorsque le porteur effectue ou subit une tentative de retrait de PA ou PM, il gagne 2% de dommages finaux pendant 2 tours (cumulable 5 fois).\n• Les effets ne peuvent pas être déclenchés si le porteur est à la fois l'attaquant et la cible.",
+        "en": "{{spell,11360,1::King Under the Mountain}}:\n• When the bearer performs or suffers an attempted AP or MP removal, they gain 2% final damage for 2 turns (stackable 5 times).\n• The effects cannot be triggered if the bearer is both the attacker and the target.",
+        "pt": "{{spell,11360,1::Rei Debaixo da Montanha}}:\n• Ao realizar ou sofrer uma tentativa de retirada de PA ou PM, o portador ganha 2% de danos finais durante 2 turnos (acumula até 5 vezes).\n• Os efeitos não poderão ser acionados se o portador for, ao mesmo tempo, atacante e alvo.",
+        "de": "{{spell,11360,1::König unter dem Berg}}:\n• Wenn der Träger versucht, einem Gegner AP oder BP zu entziehen, oder ein Gegner dies bei ihm versucht, erhöht sich sein Endschaden 2 Runden lang um 2 % (5-mal kumulierbar).\n• Wenn der Träger sowohl der Angreifer als auch das Ziel ist, wird die Wirkung nicht ausgelöst.",
+        "es": "{{spell,11360,1::Rey Bajo la Montaña}}:\n• Cuando el portador realiza o sufre un intento de retirada de PA o PM, gana un 2% de daños finales durante 2 turnos (acumulable 5 veces).\n• Los efectos no pueden activarse si el portador es atacante y objetivo al mismo tiempo."
       }
     }
   },
@@ -8493,11 +8494,11 @@
         "es": "Sabiduría de Ganymed"
       },
       "description": {
-        "fr": "Sagesse de Ganymède :\n• Le porteur gagne 2 PA les tours pairs, et perd 1 PA et 1 PM les tours impairs.",
-        "en": "Ganymede's Wisdom:\n• The bearer gains 2 AP on even turns and loses 1 AP and 1 MP on odd turns.",
-        "pt": "Sabedoria de Ganimede:\n• O portador ganha 2 PA nos turnos pares e perde 1 PA e 1 PM nos turnos ímpares.",
-        "de": "Weisheit des Ganymeds:\n• Der Träger erhält in den geraden Runden 2 AP und verliert in den ungeraden Runden 1 AP und 1 BP.",
-        "es": "Sabiduría de Ganymed:\n• El portador gana 2 PA los turnos pares y pierde 1 PA y 1 PM los turnos impares."
+        "fr": "{{spell,11361,1::Sagesse de Ganymède}} :\n• Le porteur gagne 2 PA les tours pairs, mais perd 1 PA et 1 PM les tours impairs.",
+        "en": "{{spell,11361,1::Ganymede's Wisdom}}:\n• The bearer gains 2 AP on even turns but loses 1 AP and 1 MP on odd turns.",
+        "pt": "{{spell,11361,1::Sabedoria de Ganimede}}:\n• O portador ganha 2 PA nos turnos pares, mas perde 1 PA e 1 PM nos turnos ímpares.",
+        "de": "{{spell,11361,1::Weisheit von Ganymed}}:\n• Der Träger erhält in den geraden Runden 2 AP, aber verliert in den ungeraden Runden 1 AP und 1 BP.",
+        "es": "{{spell,11361,1::Sabiduría de Ganymed}}:\n• El portador gana 2 PA los turnos pares, pero pierde 1 PA y 1 PM los turnos impares."
       }
     }
   },
@@ -9327,11 +9328,11 @@
         "es": "Ardor de la Ciudad Oscura"
       },
       "description": {
-        "fr": "Ardeur de la Cité Sombre :\n• À chaque début de tour, le porteur et ses alliés gagnent 1% de dommages finaux pendant 1 tour pour chaque combattant ennemi en vie (cumulable 4 fois).",
-        "en": "Ardour of the Dark City:\n• At the start of each turn, the bearer and their allies gain 1% final damage for 1 turn for each enemy fighter alive (stackable 4 times).",
-        "pt": "Ímpeto da Cidade Sombria:\n• No começo de cada turno, o portador e seus aliados ganham 1% de danos finais durante 1 turno para cada combatente inimigo vivo (acumula até 4 vezes).",
-        "de": "Leidenschaft der Dunklen Stadt:\n• Zu Beginn jeder Runde erhöht sich der Endschaden des Trägers und seiner Verbündeten 1 Runde lang um 1 % pro am Leben befindlichem gegnerischen Kämpfer (4-mal kumulierbar).",
-        "es": "Ardor de la Ciudad Oscura:\n• Al inicio de cada turno, el portador y sus aliados ganan un 1% de daños finales durante 1 turno por cada luchador enemigo vivo (acumulable hasta 4 veces)."
+        "fr": "{{spell,31856,1::Ardeur de la Cité Sombre}} :\n• À chaque début de tour, le porteur et ses alliés gagnent 1% de dommages finaux pendant 1 tour pour chaque combattant ennemi en vie (cumulable 4 fois).",
+        "en": "{{spell,31856,1::Ardour of the Dark City}}:\n• At the start of each turn, the bearer and their allies gain 1% final damage for 1 turn for each enemy fighter alive (stackable 4 times).",
+        "pt": "{{spell,31856,1::Ímpeto da Cidade Sombria}}:\n• No começo de cada turno, o portador e seus aliados ganham 1% de danos finais durante 1 turno para cada combatente inimigo vivo (acumula até 4 vezes).",
+        "de": "{{spell,31856,1::Leidenschaft der Dunklen Stadt}}:\n• Zu Beginn jeder Runde erhöht sich der Endschaden des Trägers und seiner Verbündeten 1 Runde lang um 1 % pro am Leben befindlichem gegnerischen Kämpfer (4-mal kumulierbar).",
+        "es": "{{spell,31856,1::Ardor de la Ciudad Oscura}}:\n• Al inicio de cada turno, el portador y sus aliados ganan un 1% de daños finales durante 1 turno por cada luchador enemigo vivo (acumulable hasta 4 veces)."
       }
     }
   },
@@ -9743,6 +9744,137 @@
       "lock": 15,
       "dodge": -15,
       "criticalDamage": 10
+    }
+  },
+  "Yh": {
+    "id": "Yh",
+    "idDofusDB": 34698,
+    "idDofusBook": 34698,
+    "name": {
+      "fr": "Casque ancien",
+      "en": "Ancient Helmet",
+      "pt": "Capacete Antigo",
+      "de": "Antiker Helm",
+      "es": "Casco viejo"
+    },
+    "level": 6,
+    "panoply": "8v",
+    "category": "hat",
+    "subCategory": "hat",
+    "stats": {
+      "vitality": 30
+    }
+  },
+  "Y4": {
+    "id": "Y4",
+    "idDofusDB": 34729,
+    "idDofusBook": 34729,
+    "name": {
+      "fr": "Lauriers Prismantiques",
+      "en": "Prismancient Laurels",
+      "pt": "Louros Prismantigos",
+      "de": "Prismantischer Lorbeerkranz",
+      "es": "Laureles prismánticos"
+    },
+    "level": 33,
+    "panoply": "8s",
+    "category": "hat",
+    "subCategory": "hat",
+    "stats": {
+      "vitality": 30,
+      "wisdom": 15,
+      "damage": 5,
+      "earthResist": 4,
+      "fireResist": 4,
+      "waterResist": 4,
+      "airResist": 4
+    }
+  },
+  "Y5": {
+    "id": "Y5",
+    "idDofusDB": 34732,
+    "idDofusBook": 34732,
+    "name": {
+      "fr": "Diadème d'Ombrâme",
+      "en": "Umbranima Diadem",
+      "pt": "Diadema de Sombralma",
+      "de": "Diadem der Schattenseele",
+      "es": "Diadema de sombralma"
+    },
+    "level": 28,
+    "panoply": "8C",
+    "category": "hat",
+    "subCategory": "hat",
+    "stats": {
+      "vitality": 20,
+      "power": 30,
+      "summon": 1,
+      "neutralResistPer": 4,
+      "earthResist": -4,
+      "fireResist": -4,
+      "waterResist": -4,
+      "airResist": -4
+    }
+  },
+  "XO": {
+    "id": "XO",
+    "idDofusDB": 34747,
+    "idDofusBook": 34747,
+    "name": {
+      "fr": "Lauriers d'Utu",
+      "en": "Utu Laurels",
+      "pt": "Louros de Utu",
+      "de": "Utus Lorbeerkranz",
+      "es": "Laureles de Utu"
+    },
+    "level": 200,
+    "panoply": "8z",
+    "category": "hat",
+    "subCategory": "hat",
+    "stats": {
+      "vitality": 350,
+      "wisdom": 60,
+      "power": 60,
+      "range": 1,
+      "earthDamage": 18,
+      "fireDamage": 18,
+      "waterDamage": 18,
+      "airDamage": 18,
+      "prospecting": 15,
+      "neutralResistPer": 4,
+      "earthResistPer": 4,
+      "fireResistPer": 4,
+      "waterResistPer": 4,
+      "airResistPer": 4,
+      "summon": -1
+    }
+  },
+  "XR": {
+    "id": "XR",
+    "idDofusDB": 34750,
+    "idDofusBook": 34750,
+    "name": {
+      "fr": "Diadème d'Eresh",
+      "en": "Eresh Diadem",
+      "pt": "Diadema de Eresh",
+      "de": "Ereshs Diadem",
+      "es": "Diadema de Eresh"
+    },
+    "level": 200,
+    "panoply": "8A",
+    "category": "hat",
+    "subCategory": "hat",
+    "stats": {
+      "vitality": 450,
+      "wisdom": 40,
+      "range": -1,
+      "summon": 1,
+      "damage": 15,
+      "prospecting": 15,
+      "dodge": 20,
+      "pushbackResist": 30,
+      "meleeDamagePer": 6,
+      "rangedResistPer": 10
     }
   }
 }

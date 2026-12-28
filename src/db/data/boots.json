@@ -8108,8 +8108,8 @@
       "fireDamage": 10,
       "heal": 12,
       "airResistPer": 10,
-      "criticalResist": 30,
-      "pushbackDamage": 25
+      "pushbackDamage": 25,
+      "criticalResist": 30
     }
   },
   "d1": {
@@ -8589,11 +8589,11 @@
         "es": "Mil Leguas"
       },
       "description": {
-        "fr": "Mille Lieues :\n• Le porteur gagne 2 PM les tours impairs.",
-        "en": "Thousand Leagues:\n• The bearer gains 2 MP on odd turns.",
-        "pt": "Mil Léguas:\n• O portador ganha 2 PM nos turnos ímpares.",
-        "de": "Tausend Meilen:\n• Der Träger erhält in den ungeraden Runden 2 BP.",
-        "es": "Mil Leguas:\n• El portador gana 2 PM en los turnos impares."
+        "fr": "{{spell,11366,1::Mille Lieues}} :\n• Le porteur gagne 2 PM les tours impairs.",
+        "en": "{{spell,11366,1::Thousand Leagues}}:\n• The bearer gains 2 MP on odd turns.",
+        "pt": "{{spell,11366,1::Mil Léguas}}:\n• O portador ganha 2 PM nos turnos ímpares.",
+        "de": "{{spell,11366,1::Tausend Meilen}}:\n• Der Träger erhält in den ungeraden Runden 2 BP.",
+        "es": "{{spell,11366,1::Mil Leguas}}:\n• El portador gana 2 PM en los turnos impares."
       }
     }
   },
@@ -8614,7 +8614,7 @@
     "stats": {
       "vitality": 350,
       "wisdom": 40,
-      "power": 40,
+      "power": 80,
       "mp": 1,
       "range": -1,
       "neutralResistPer": 2,
@@ -8623,7 +8623,8 @@
       "waterResistPer": 2,
       "airResistPer": 2,
       "mpReduction": 20,
-      "pushbackDamage": 40
+      "pushbackDamage": 40,
+      "pushbackResist": 40
     },
     "specialEffect": {
       "name": {
@@ -8634,11 +8635,11 @@
         "es": "Los Culo Pateado"
       },
       "description": {
-        "fr": "Les Culs Bottés :\n• À chaque début et fin de tour, le porteur repousse de 2 cases les entités à son contact.",
-        "en": "The Kicked Asses:\n• At the start and end of each turn, the bearer pushes adjacent entities back by 2 cells.",
-        "pt": "Os Bota-Fora:\n• No começo e no fim de cada turno, o portador empurra as entidades em contato por 2 células.",
-        "de": "Die allerwertesten Treter:\n• Jedes Mal zu Rundenbeginn und am Rundenende stößt der Träger alle Gegner in Nahkampfentfernung um 2 Felder zurück.",
-        "es": "Los Culo Pateado:\n• Al principio y final de cada turno, el portador empuja 2 casillas a las entidades en contacto con él."
+        "fr": "{{spell,11367,1::Les Culs Bottés}} :\n• À chaque début et fin de tour, le porteur repousse de 2 cases les entités à son contact.",
+        "en": "{{spell,11367,1::The Kicked Asses}}:\n• At the start and end of each turn, the bearer pushes adjacent entities back by 2 cells.",
+        "pt": "{{spell,11367,1::Os Bota-Fora}}:\n• No começo e no fim de cada turno, o portador empurra as entidades em contato por 2 células.",
+        "de": "{{spell,11367,1::Die allerwertesten Treter}}:\n• Jedes Mal zu Rundenbeginn und am Rundenende stößt der Träger alle Gegner in Reichweite um 2 Felder zurück.",
+        "es": "{{spell,11367,1::Los Culo Pateado}}:\n• Al principio y final de cada turno, el portador empuja 2 casillas a las entidades en contacto con él."
       }
     }
   },
@@ -8669,8 +8670,8 @@
       "neutralResistPer": 10,
       "fireResistPer": 10,
       "lock": 10,
-      "criticalResist": -30,
-      "pushbackDamage": 20
+      "pushbackDamage": 20,
+      "criticalResist": -30
     }
   },
   "ln": {
@@ -9184,8 +9185,8 @@
       "dodge": 8,
       "lock": -10,
       "mpResist": 6,
-      "criticalResist": 15,
-      "pushbackDamage": 20
+      "pushbackDamage": 20,
+      "criticalResist": 15
     }
   },
   "Nt": {
@@ -9257,11 +9258,11 @@
         "es": "Clarividencia de Mériana"
       },
       "description": {
-        "fr": "Clairvoyance de Mériana :\n• Lorsque le porteur occasionne des dommages élémentaires, il gagne du Retrait selon l'élément pendant 2 tours (cumulable 8 fois, partagé entre les effets) :\n • Terre & Eau : 5 Retrait PM\n • Feu & Air : 5 Retrait PA",
-        "en": "Meriana's Clairvoyance:\n• When the bearer inflicts elemental damage, they gain Reduction based on the element for 2 turns (stackable 8 times, shared among effects):\n • Earth & Water: 5 MP Reduction\n• Fire & Air: 5 AP Reduction",
-        "pt": "Clarividência de Meriana:\n• Quando o portador inflige danos elementares, ele ganha Retirada de acordo com o elemento durante 2 turnos (acumula até 8 vezes, repartido entre os efeitos):\n • Terra e Água: 5 de retirada de PM\n• Fogo e Ar: 5 de retirada de PA",
-        "de": "Merianas Hellsicht:\n• Wenn der Träger Elementarschaden verursacht, erhält er 2 Runden lang einen Entzug im jeweiligen Element (8-mal kumulierbar, auf die einzelnen Wirkungen aufgeteilt):\n • Erde und Wasser: 5 BP-Entzug\n• Feuer und Luft: 5 AP-Entzug",
-        "es": "Clarividencia de Mériana:\n• Cuando el portador ocasiona daños elementales, gana retirada según el elemento durante 2 turnos (acumulable 8 veces, compartido entre los efectos):\n • Tierra y agua: 5 de retirada de PM\n• Fuego y aire: 5 de retirada de PA"
+        "fr": "{{spell,31858,1::Clairvoyance de Mériana}} :\n• Lorsque le porteur occasionne des dommages élémentaires, il gagne du Retrait selon l'élément pendant 2 tours (cumulable 8 fois, partagé entre les effets) :\n • Terre & Eau : 5 Retrait PM\n • Feu & Air : 5 Retrait PA",
+        "en": "{{spell,31858,1::Meriana's Clairvoyance}}:\n• When the bearer inflicts elemental damage, they gain Reduction based on the element for 2 turns (stackable 8 times, shared among effects):\n • Earth & Water: 5 MP Reduction\n• Fire & Air: 5 AP Reduction",
+        "pt": "{{spell,31858,1::Clarividência de Meriana}}:\n• Quando o portador inflige danos elementares, ele ganha Retirada de acordo com o elemento durante 2 turnos (acumula até 8 vezes, repartido entre os efeitos):\n• Terra e água: 5 de retirada de PM\n• Fogo e ar: 5 de retirada de PA",
+        "de": "{{spell,31858,1::Merianas Hellsicht}}:\n• Wenn der Träger Elementarschaden verursacht, erhält er 2 Runden lang einen Entzug im jeweiligen Element (8-mal kumulierbar, auf die einzelnen Wirkungen aufgeteilt):\n • Erde & Wasser: 5 BP-Entzug\n • Feuer & Luft: 5 AP-Entzug",
+        "es": "{{spell,31858,1::Clarividencia de Meriana}}:\n• Cuando el portador ocasiona daños elementales, gana retirada según el elemento durante 2 turnos (acumulable 8 veces, compartido entre los efectos):\n • Tierra y agua: 5 de retirada de PM\n • Fuego y aire: 5 de retirada de PA."
       }
     }
   },
@@ -9475,6 +9476,79 @@
       "earthResistPer": 15,
       "mpResist": 12,
       "criticalResist": -15
+    }
+  },
+  "Yk": {
+    "id": "Yk",
+    "idDofusDB": 34699,
+    "idDofusBook": 34699,
+    "name": {
+      "fr": "Sandales élimées",
+      "en": "Threadbare Sandals",
+      "pt": "Sandálias Gastas",
+      "de": "Ausgelatschte Sandalen",
+      "es": "Sandalias raídas"
+    },
+    "level": 7,
+    "panoply": "8v",
+    "category": "boots",
+    "subCategory": "boots",
+    "stats": {
+      "dodge": 5
+    }
+  },
+  "Ya": {
+    "id": "Ya",
+    "idDofusDB": 34734,
+    "idDofusBook": 34734,
+    "name": {
+      "fr": "Sandales Thalassydres",
+      "en": "Hydragon Sandals",
+      "pt": "Sandálias Talassidras",
+      "de": "Wasserhydra-Sandalen",
+      "es": "Sandalias de hídrada"
+    },
+    "level": 36,
+    "panoply": "8u",
+    "category": "boots",
+    "subCategory": "boots",
+    "stats": {
+      "vitality": 50,
+      "criticalChance": 6,
+      "mp": 1,
+      "waterResistPer": 3,
+      "fireResistPer": -3
+    }
+  },
+  "XT": {
+    "id": "XT",
+    "idDofusDB": 34752,
+    "idDofusBook": 34752,
+    "name": {
+      "fr": "Sandales de Tiama",
+      "en": "Tiama Sandals",
+      "pt": "Sandálias de Tiama",
+      "de": "Tiamas Sandalen",
+      "es": "Sandalias de Tiama"
+    },
+    "level": 200,
+    "panoply": "8B",
+    "category": "boots",
+    "subCategory": "boots",
+    "stats": {
+      "vitality": 400,
+      "chance": 40,
+      "wisdom": 40,
+      "power": 40,
+      "criticalChance": 10,
+      "mp": 1,
+      "waterDamage": 15,
+      "heal": 20,
+      "prospecting": 20,
+      "earthResistPer": 4,
+      "waterResistPer": 12,
+      "airResistPer": 4,
+      "fireResistPer": -6
     }
   }
 }

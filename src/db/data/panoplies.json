@@ -21188,5 +21188,455 @@
         "chance": 60
       }
     ]
+  },
+  "8v": {
+    "id": "8v",
+    "idDofusDB": 1106,
+    "name": {
+      "fr": "Panoplie des naufragés Dixiens",
+      "en": "Tenian Castaway Set",
+      "pt": "Conjunto dos Náufragos Dezianos",
+      "de": "Ausrüstungsset der schiffbrüchigen Zehnianer",
+      "es": "Set de náufragos dieceros"
+    },
+    "level": 10,
+    "items": [
+      "Ye",
+      "Yf",
+      "Yg",
+      "Yh",
+      "Yi",
+      "Yj",
+      "Yk",
+      "Yl",
+      "Ym"
+    ],
+    "stats": [
+      {},
+      {
+        "strength": 5,
+        "intelligence": 5,
+        "chance": 5,
+        "agility": 5,
+        "vitality": 5
+      },
+      {
+        "strength": 10,
+        "intelligence": 10,
+        "chance": 10,
+        "agility": 10,
+        "damage": 1,
+        "vitality": 10
+      },
+      {
+        "strength": 15,
+        "intelligence": 15,
+        "chance": 15,
+        "agility": 15,
+        "damage": 1,
+        "vitality": 15
+      },
+      {
+        "strength": 20,
+        "intelligence": 20,
+        "chance": 20,
+        "agility": 20,
+        "damage": 2,
+        "vitality": 20
+      },
+      {
+        "strength": 25,
+        "intelligence": 25,
+        "chance": 25,
+        "agility": 25,
+        "damage": 2,
+        "vitality": 25
+      },
+      {
+        "strength": 30,
+        "intelligence": 30,
+        "chance": 30,
+        "agility": 30,
+        "damage": 3,
+        "vitality": 30
+      },
+      {
+        "strength": 35,
+        "intelligence": 35,
+        "chance": 35,
+        "agility": 35,
+        "damage": 3,
+        "vitality": 35
+      },
+      {
+        "strength": 40,
+        "intelligence": 40,
+        "chance": 40,
+        "agility": 40,
+        "damage": 4,
+        "vitality": 40
+      }
+    ]
+  },
+  "8t": {
+    "id": "8t",
+    "idDofusDB": 1107,
+    "name": {
+      "fr": "Panoplie des Charbosaures",
+      "en": "Charcosaur Set",
+      "pt": "Conjunto dos Carvossauros",
+      "de": "Kohlensaurier-Set",
+      "es": "Set de los carbosaurios"
+    },
+    "level": 15,
+    "items": [
+      "Y2",
+      "Y9",
+      "Yd"
+    ],
+    "stats": [
+      {},
+      {
+        "initiative": 50,
+        "power": 10,
+        "vitality": 10
+      },
+      {
+        "summon": 1,
+        "initiative": 100,
+        "power": 20,
+        "vitality": 20
+      }
+    ]
+  },
+  "8r": {
+    "id": "8r",
+    "idDofusDB": 1114,
+    "name": {
+      "fr": "Panoplie des Zéphyvernes",
+      "en": "Zephyvern Set",
+      "pt": "Conjunto dos Zefiverns",
+      "de": "Tatzephyrwurm-Set",
+      "es": "Set de los cefivernos"
+    },
+    "level": 20,
+    "items": [
+      "XX",
+      "Y6",
+      "Y8"
+    ],
+    "stats": [
+      {},
+      {
+        "dodge": 3,
+        "power": 10,
+        "vitality": 10
+      },
+      {
+        "summon": 1,
+        "power": 20,
+        "dodge": 6,
+        "vitality": 20
+      }
+    ]
+  },
+  "8q": {
+    "id": "8q",
+    "idDofusDB": 1115,
+    "name": {
+      "fr": "Panoplie Mandragon",
+      "en": "Salamandrake Set",
+      "pt": "Conjunto Mandragão",
+      "de": "Drachaunen-Set",
+      "es": "Set de mandragón"
+    },
+    "level": 25,
+    "items": [
+      "XW",
+      "XY",
+      "Y3"
+    ],
+    "stats": [
+      {},
+      {
+        "lock": 3,
+        "power": 10,
+        "vitality": 10
+      },
+      {
+        "summon": 1,
+        "power": 20,
+        "lock": 6,
+        "vitality": 20
+      }
+    ]
+  },
+  "8u": {
+    "id": "8u",
+    "idDofusDB": 1116,
+    "name": {
+      "fr": "Panoplie Thalassydre",
+      "en": "Hydragon Set",
+      "pt": "Conjunto Talassidra",
+      "de": "Wasserhydra-Set",
+      "es": "Set de hídrada"
+    },
+    "level": 40,
+    "items": [
+      "Ya",
+      "Yb",
+      "Yc"
+    ],
+    "stats": [
+      {},
+      {
+        "criticalChance": 3,
+        "power": 10,
+        "vitality": 10
+      },
+      {
+        "summon": 1,
+        "criticalChance": 6,
+        "power": 20,
+        "vitality": 20
+      }
+    ]
+  },
+  "8s": {
+    "id": "8s",
+    "idDofusDB": 1117,
+    "name": {
+      "fr": "Panoplie Prismantique",
+      "en": "Prismancient Set",
+      "pt": "Conjunto Prismantigo",
+      "de": "Prismantisches Ausrüstungsset",
+      "es": "Set prismántico"
+    },
+    "level": 35,
+    "items": [
+      "Y0",
+      "Y4",
+      "Y7"
+    ],
+    "stats": [
+      {},
+      {
+        "wisdom": 10,
+        "earthResist": 5,
+        "airResist": 5,
+        "waterResist": 5,
+        "fireResist": 5,
+        "vitality": 10
+      },
+      {
+        "airResist": 10,
+        "waterResist": 10,
+        "fireResist": 10,
+        "earthResist": 10,
+        "wisdom": 20,
+        "range": 1,
+        "vitality": 20
+      }
+    ]
+  },
+  "8C": {
+    "id": "8C",
+    "idDofusDB": 1118,
+    "name": {
+      "fr": "Panoplie des Ombrâmes",
+      "en": "Umbranima Set",
+      "pt": "Conjunto das Sombralmas",
+      "de": "Ausrüstungsset der Schattenseelen",
+      "es": "Set de sombralmas"
+    },
+    "level": 30,
+    "items": [
+      "XZ",
+      "Y1",
+      "Y5"
+    ],
+    "stats": [
+      {},
+      {
+        "damage": 2,
+        "power": 10,
+        "vitality": 10
+      },
+      {
+        "summon": 1,
+        "damage": 4,
+        "power": 20,
+        "vitality": 20
+      }
+    ]
+  },
+  "8w": {
+    "id": "8w",
+    "idDofusDB": 1119,
+    "name": {
+      "fr": "Cendres de Guira",
+      "en": "Guira's Ashes",
+      "pt": "Cinzas de Guira",
+      "de": "Guiras Asche",
+      "es": "Cenizas de Guira"
+    },
+    "level": 200,
+    "items": [
+      "XE",
+      "XF",
+      "XG"
+    ],
+    "stats": [
+      {},
+      {
+        "power": 80
+      },
+      {
+        "power": 80,
+        "ap": 1
+      }
+    ]
+  },
+  "8x": {
+    "id": "8x",
+    "idDofusDB": 1120,
+    "name": {
+      "fr": "Reliques d'Elil",
+      "en": "Elil's Relics",
+      "pt": "Relíquias de Elil",
+      "de": "Elils Relikte",
+      "es": "Reliquias de Elil"
+    },
+    "level": 200,
+    "items": [
+      "XH",
+      "XI",
+      "XJ"
+    ],
+    "stats": [
+      {},
+      {
+        "vitality": 200
+      },
+      {
+        "vitality": 200,
+        "ap": 1
+      }
+    ]
+  },
+  "8y": {
+    "id": "8y",
+    "idDofusDB": 1121,
+    "name": {
+      "fr": "Souvenirs de Ninma",
+      "en": "Ninma's Memories",
+      "pt": "Lembranças de Ninma",
+      "de": "Ninmas Erinnerungen",
+      "es": "Recuerdos de Ninma"
+    },
+    "level": 200,
+    "items": [
+      "XK",
+      "XL",
+      "XM"
+    ],
+    "stats": [
+      {},
+      {
+        "ap": 1
+      },
+      {
+        "ap": 2
+      }
+    ]
+  },
+  "8B": {
+    "id": "8B",
+    "idDofusDB": 1122,
+    "name": {
+      "fr": "Vestiges de Tiama",
+      "en": "Tiama's Artefacts",
+      "pt": "Vestígios de Tiama",
+      "de": "Tiamas Überreste",
+      "es": "Vestigios de Tiama"
+    },
+    "level": 200,
+    "items": [
+      "XT",
+      "XU",
+      "XV"
+    ],
+    "stats": [
+      {},
+      {
+        "criticalChance": 10
+      },
+      {
+        "criticalChance": 10,
+        "ap": 1
+      }
+    ]
+  },
+  "8z": {
+    "id": "8z",
+    "idDofusDB": 1123,
+    "name": {
+      "fr": "Trésors d'Utu",
+      "en": "Utu's Treasures",
+      "pt": "Tesouros de Utu",
+      "de": "Utus Schätze",
+      "es": "Tesoros de Utu"
+    },
+    "level": 200,
+    "items": [
+      "XN",
+      "XO",
+      "XP"
+    ],
+    "stats": [
+      {},
+      {
+        "airResistPer": 4,
+        "neutralResistPer": 4,
+        "fireResistPer": 4,
+        "waterResistPer": 4,
+        "earthResistPer": 4
+      },
+      {
+        "airResistPer": 4,
+        "ap": 1,
+        "neutralResistPer": 4,
+        "fireResistPer": 4,
+        "waterResistPer": 4,
+        "earthResistPer": 4
+      }
+    ]
+  },
+  "8A": {
+    "id": "8A",
+    "idDofusDB": 1124,
+    "name": {
+      "fr": "Stigmates d'Eresh",
+      "en": "Eresh's Scars",
+      "pt": "Estigmas de Eresh",
+      "de": "Ereshs Stigmata",
+      "es": "Estigmas de Eresh"
+    },
+    "level": 200,
+    "items": [
+      "XQ",
+      "XR",
+      "XS"
+    ],
+    "stats": [
+      {},
+      {
+        "dodge": 40
+      },
+      {
+        "dodge": 40,
+        "ap": 1
+      }
+    ]
   }
 }

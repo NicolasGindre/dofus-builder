@@ -635,11 +635,11 @@
         "es": "Bendición de los Dofus"
       },
       "description": {
-        "fr": "Bénédiction des Dofus :\n• Augmente une caractéristique élémentaire du porteur par tour de jeu :\n • <sprite name=\"eau\"> 400 Chance > <sprite name=\"terre\"> 400 Force > <sprite name=\"air\"> 400 Agilité > <sprite name=\"feu\"> 400 Intelligence",
-        "en": "Dofus Blessing:\n• Increases one of the bearer's elemental characteristics per turn:\n• <sprite name=\"eau\"> 400 Chance > <sprite name=\"terre\"> 400 Strength > <sprite name=\"air\"> 400 Agility > <sprite name=\"feu\"> 400 Intelligence",
-        "pt": "Bênção dos Dofus:\n• Aumenta uma característica elementar do portador a cada turno de jogo:\n• <sprite name=\"eau\"> 400 de sorte > <sprite name=\"terre\"> 400 de força > <sprite name=\"air\"> 400 de agilidade > <sprite name=\"feu\"> 400 de inteligência",
-        "de": "Segen der Dofus:\n• Erhöht pro Runde eine Elementareigenschaft des Trägers:\n• <sprite name=\"eau\"> 400 Glück > <sprite name=\"terre\"> 400 Stärke > <sprite name=\"air\"> 400 Flinkheit > <sprite name=\"feu\"> 400 Intelligenz",
-        "es": "Bendición de los Dofus:\n• Aumenta una característica elemental del portador por turno de juego:\n• <sprite name=\"eau\"> 400 de suerte > <sprite name=\"terre\"> 400 de fuerza > <sprite name=\"air\"> 400 de agilidad > <sprite name=\"feu\"> 400 de inteligencia"
+        "fr": "{{spell,7331,1::Bénédiction des Dofus}} :\n• Augmente une caractéristique élémentaire du porteur par tour de jeu :\n • <sprite name=\"eau\"> 400 Chance > <sprite name=\"terre\"> 400 Force > <sprite name=\"air\"> 400 Agilité > <sprite name=\"feu\"> 400 Intelligence",
+        "en": "{{spell,7331,1::Dofus Blessing}}:\n• Increases one of the bearer's elemental characteristics per turn:\n• <sprite name=\"eau\"> 400 Chance > <sprite name=\"terre\"> 400 Strength > <sprite name=\"air\"> 400 Agility > <sprite name=\"feu\"> 400 Intelligence",
+        "pt": "{{spell,7331,1::Bênção dos Dofus}}:\n• Aumenta os atributos elementares do portador por turno de jogo:\n • <sprite name=\"eau\"> 400 de sorte > <sprite name=\"terre\"> 400 de força > <sprite name=\"air\"> 400 de agilidade > <sprite name=\"feu\"> 400 de inteligência",
+        "de": "{{spell,7331,1::Segen der Dofus}}:\n• Erhöht pro Runde eine Elementareigenschaft des Trägers:\n • <sprite name=\"eau\"> 400 Glück -> <sprite name=\"terre\"> 400 Stärke -> <sprite name=\"air\"> 400 Flinkheit -> <sprite name=\"feu\"> 400 Intelligenz",
+        "es": "{{spell,7331,1::Bendición de los Dofus}}:\n• Aumenta una característica elemental del portador por turno de juego:\n • <sprite name=\"eau\"> 400 de suerte > <sprite name=\"terre\"> 400 de fuerza > <sprite name=\"air\"> 400 de agilidad > <sprite name=\"feu\"> 400 de inteligencia"
       }
     }
   },
@@ -2606,8 +2606,8 @@
       "summon": 1,
       "dodge": 6,
       "mpResist": 8,
-      "criticalResist": 15,
-      "pushbackDamage": 15
+      "pushbackDamage": 15,
+      "criticalResist": 15
     }
   },
   "tI": {
@@ -6770,18 +6770,14 @@
       "wisdom": 40,
       "power": 100,
       "range": -1,
-      "neutralDamage": 10,
-      "earthDamage": 10,
-      "fireDamage": 10,
-      "waterDamage": 10,
-      "airDamage": 10,
       "initiative": 400,
       "neutralResistPer": 7,
       "earthResistPer": 7,
       "fireResistPer": 7,
       "lock": 15,
       "mpResist": 20,
-      "criticalResist": -30
+      "criticalResist": -30,
+      "meleeDamagePer": 6
     },
     "specialEffect": {
       "name": {
@@ -6792,11 +6788,11 @@
         "es": "Valentía de Rykke Errel"
       },
       "description": {
-        "fr": "Bravoure de Rykke Errel :\n• Lorsque le porteur subit une attaque à distance, il gagne 10% de son niveau en bouclier et perd 1% de dommages à distance pendant 1 tour par case d'éloignement avec son attaquant (11 cases maximum).",
-        "en": "Rykke Errel's Bravery:\n• When the bearer suffers a ranged attack, they gain 10% of their level as shield and lose 1% ranged damage for 1 turn for each cell of distance from their attacker (max. 11 cells).",
-        "pt": "Bravura de Rykke Errel:\n• Ao sofrer um ataque a distância, o portador ganha 10% do seu nível em escudo e perde 1% dos danos a distância durante 1 turno por célula de distância do atacante (máximo de 11 células).",
-        "de": "Mut von Rykke Errel:\n• Wenn der Träger einen Fernkampfangriff erleidet, erhöht sich 1 Runde lang seine Schildstufe um 10 % und sein Fernkampfschaden verringert sich um 1 % pro Feld Entfernung von seinem Angreifer (maximal 11 Felder).",
-        "es": "Valentía de Rykke Errel:\n• Cuando el portador recibe un ataque a distancia, gana un 10% de su nivel en escudo y pierde un 1% de daños a distancia durante 1 turno por casilla de alejamiento con su atacante (máximo de 11 casillas)."
+        "fr": "{{spell,11363,1::Bravoure de Rykke Errel}} :\n• Lorsque le porteur subit une attaque à distance, il gagne 10% de son niveau en bouclier et perd 1% de dommages à distance pendant 1 tour par case d'éloignement avec son attaquant (11 cases maximum).",
+        "en": "{{spell,11363,1::Rykke Errel's Bravery}}:\n• When the bearer suffers a ranged attack, they gain 10% of their level as shield and lose 1% ranged damage for 1 turn for each cell of distance from their attacker (max. 11 cells).",
+        "pt": "{{spell,11363,1::Bravura de Rykke Errel}}:\n• Ao sofrer um ataque a distância, o portador ganha 10% do seu nível em escudo e perde 1% dos danos a distância durante 1 turno por célula de distância do atacante (máximo de 11 células).",
+        "de": "{{spell,11363,1::Mut von Rykke Errel}}:\n• Wenn der Träger einen Fernkampfangriff erleidet, erhält er 1 Runde lang 10 % seiner Stufe als Schild und sein Fernkampfschaden verringert sich um 1 % pro Feld Entfernung von seinem Angreifer (maximal 11 Felder).",
+        "es": "{{spell,11363,1::Valentía de Rykke Errel}}:\n• Cuando el portador recibe un ataque a distancia, gana un 10% de su nivel en escudo y pierde un 1% de daños a distancia durante 1 turno por casilla de alejamiento con su atacante (máximo de 11 casillas)."
       }
     }
   },
@@ -6831,11 +6827,11 @@
         "es": "Asimilación Elemental"
       },
       "description": {
-        "fr": "Assimilation Élémentaire :\n• Lorsque le porteur subit des dommages dans un élément, il gagne 4% de résistance dans cet élément pendant 2 tours (cumulable 5 fois, partagé entre les éléments).",
-        "en": "Elemental Assimilation:\n• When the bearer suffers damage in an element, they gain 4% resistance in that element for 2 turns (stackable 5 times, shared between elements).",
-        "pt": "Assimilação Elementar:\n• Ao sofrer danos em um elemento, o portador ganha 4% de resistência nesse elemento por 2 turnos (acumula até 5 vezes, repartido entre os elementos).",
-        "de": "Elementar-Assimilierung:\n• Wenn der Träger Schaden in einem Element erleidet, erhält er 2 Runden lang 4 % Resistenz in diesem Element. (5-mal kumulierbar, zwischen den Elementen aufgeteilt).",
-        "es": "Asimilación Elemental:\n• Cuando el portador sufre daños con un elemento, gana un 4% de resistencia en este elemento durante 2 turnos (acumulable 5 veces, compartido entre los elementos)."
+        "fr": "{{spell,11365,1::Assimilation Élémentaire}} :\n• Lorsque le porteur subit des dommages dans un élément, il gagne 4% de résistance dans cet élément pendant 2 tours (cumulable 5 fois, partagé entre les éléments).",
+        "en": "{{spell,11365,1::Elemental Assimilation}}:\n• When the bearer suffers damage in an element, they gain 4% resistance in that element for 2 turns (stackable 5 times, shared between elements).",
+        "pt": "{{spell,11365,1::Assimilação Elementar}}:\n• Ao sofrer danos em um elemento, o portador ganha 4% de resistência nesse elemento por 2 turnos (acumula até 5 vezes, repartido entre os elementos).",
+        "de": "{{spell,11365,1::Elementar-Assimilierung}}:\n• Wenn der Träger Schaden in einem Element erleidet, erhält er 2 Runden lang 4 % Resistenz in diesem Element (5-mal kumulierbar, zwischen den Elementen aufgeteilt).",
+        "es": "{{spell,11365,1::Asimilación Elemental}}:\n• Cuando el portador sufre daños con un elemento, gana un 4% de resistencia en este elemento durante 2 turnos (acumulable 5 veces, compartido entre los elementos)."
       }
     }
   },
@@ -6983,8 +6979,8 @@
       "earthResistPer": 12,
       "airResistPer": 3,
       "mpReduction": 10,
-      "criticalResist": -30,
-      "pushbackDamage": 60
+      "pushbackDamage": 60,
+      "criticalResist": -30
     }
   },
   "Uj": {
@@ -7028,11 +7024,11 @@
         "es": "Nube Pestilente"
       },
       "description": {
-        "fr": "Nuée Pestilentielle :\n• Lorsque le porteur remonte à 90% de sa vie, il applique un poison de début de tour de 18 dans son meilleur élément d'attaque sur les entités à 2 cases ou moins de lui pendant 2 tours (cumulable 1 fois).",
-        "en": "Pestilential Fog:\n• When the bearer reaches 90% health, they apply a start-of-turn poison for 18 damage in their best attack element on entities within 2 cells or less of the bearer for 2 turns (stackable 1 time).",
-        "pt": "Nuvem Pestilenta:\n• Quando o portador volta a ter 90% da vida, ele aplica um veneno de início de turno de 18 em seu melhor elemento de ataque às entidades a até 2 células dele por 2 turnos (acumula 1 vez).",
-        "de": "Pestilenzwolke:\n• Wenn der Träger wieder 90 % seiner Lebenspunkte hat, wendet er am Anfang der Runde für 2 Runden ein Gift von 18 in seinem besten Angriffselement auf Einheiten an, die maximal 2 Felder von ihm entfernt sind (1-mal kumulierbar).",
-        "es": "Nube Pestilente:\n• Cuando el portador sube al 90% de su vida, aplica un veneno de inicio de turno de 18 con su mejor elemento de ataque a las entidades a 2 casillas o menos de él durante 2 turnos (acumulable 1 vez)."
+        "fr": "{{spell,15975,1::Nuée Pestilentielle}} :\n• Lorsque le porteur remonte à 90% de sa vie, il applique un poison de début de tour de 18 dans son meilleur élément d'attaque sur les ennemis à 2 cases ou moins de lui pendant 2 tours (cumulable 1 fois).",
+        "en": "{{spell,15975,1::Pestilential Fog}}:\n• When the bearer reaches 90% health, they apply a start-of-turn poison for 18 damage in their best attack element on enemies within 2 cells or less of the bearer for 2 turns (stackable 1 time).",
+        "pt": "{{spell,15975,1::Nuvem Pestilenta}}:\n• Quando o portador volta a ter 90% da vida, ele aplica um veneno de início de turno de 18 em seu melhor elemento de ataque aos inimigos a até 2 células dele por 2 turnos (acumula até 1 vez).",
+        "de": "{{spell,15975,1::Pestilenzwolke}}:\n• Wenn der Träger wieder 90 % seiner Lebenspunkte hat, wendet er am Anfang der Runde für 2 Runden ein Gift von 18 in seinem besten Angriffselement auf Gegner an, die maximal 2 Felder von ihm entfernt sind (1-mal kumulierbar).",
+        "es": "{{spell,15975,1::Nube Pestilente}}:\n• Cuando el portador sube al 90% de su vida, aplica un veneno de inicio de turno de 18 con su mejor elemento de ataque a los enemigos a 2 casillas o menos de él durante 2 turnos (acumulable 1 vez)."
       }
     }
   },
@@ -7864,6 +7860,77 @@
       "lock": 10,
       "mpResist": -10,
       "criticalDamage": 25
+    }
+  },
+  "Yi": {
+    "id": "Yi",
+    "idDofusDB": 34696,
+    "idDofusBook": 34696,
+    "name": {
+      "fr": "Toge délavée",
+      "en": "Faded Toga",
+      "pt": "Toga Desbotada",
+      "de": "Verwaschene Toga",
+      "es": "Toga descolorida"
+    },
+    "level": 4,
+    "panoply": "8v",
+    "category": "cloak",
+    "subCategory": "cloak",
+    "stats": {
+      "initiative": 150
+    }
+  },
+  "Y6": {
+    "id": "Y6",
+    "idDofusDB": 34722,
+    "idDofusBook": 34722,
+    "name": {
+      "fr": "Ailes de Zéphyvernes",
+      "en": "Zephyvern Wings",
+      "pt": "Asas Zefiverns",
+      "de": "Tatzephyrwurm-Flügel",
+      "es": "Alas de cefiverno"
+    },
+    "level": 16,
+    "panoply": "8r",
+    "category": "cloak",
+    "subCategory": "cloak",
+    "stats": {
+      "mp": 1,
+      "damage": 2,
+      "airResistPer": 3,
+      "earthResistPer": -3
+    }
+  },
+  "XH": {
+    "id": "XH",
+    "idDofusDB": 34740,
+    "idDofusBook": 34740,
+    "name": {
+      "fr": "Ailes d'Elil",
+      "en": "Elil Wings",
+      "pt": "Asas de Elil",
+      "de": "Elils Flügel",
+      "es": "Alas de Elil"
+    },
+    "level": 200,
+    "panoply": "8x",
+    "category": "cloak",
+    "subCategory": "cloak",
+    "stats": {
+      "vitality": 500,
+      "agility": 40,
+      "wisdom": 40,
+      "power": 40,
+      "criticalChance": 5,
+      "mp": 1,
+      "airDamage": 18,
+      "prospecting": 15,
+      "fireResistPer": 6,
+      "waterResistPer": 6,
+      "lock": 15,
+      "dodge": -15
     }
   }
 }

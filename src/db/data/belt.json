@@ -524,16 +524,6 @@
     "level": 37,
     "category": "belt",
     "subCategory": "belt",
-    "requirements": [
-      [
-        {
-          "stat": "wisdom",
-          "type": "moreThan",
-          "value": 49
-        }
-      ]
-    ],
-    "criterions": "CW>49&Ps=1",
     "stats": {
       "vitality": 50,
       "wisdom": 25,
@@ -556,16 +546,6 @@
     "level": 36,
     "category": "belt",
     "subCategory": "belt",
-    "requirements": [
-      [
-        {
-          "stat": "wisdom",
-          "type": "moreThan",
-          "value": 49
-        }
-      ]
-    ],
-    "criterions": "CW>49&Ps=2",
     "stats": {
       "vitality": 60,
       "wisdom": 25,
@@ -1272,7 +1252,6 @@
     "level": 53,
     "category": "belt",
     "subCategory": "belt",
-    "criterions": "Ps=1",
     "stats": {
       "intelligence": 30,
       "initiative": 150,
@@ -1296,7 +1275,6 @@
     "level": 53,
     "category": "belt",
     "subCategory": "belt",
-    "criterions": "Ps=2",
     "stats": {
       "strength": 40,
       "earthDamage": 3,
@@ -4795,8 +4773,8 @@
       "earthResistPer": 10,
       "airResist": 15,
       "lock": -4,
-      "criticalResist": 10,
-      "pushbackDamage": 15
+      "pushbackDamage": 15,
+      "criticalResist": 10
     }
   },
   "Ih": {
@@ -8143,11 +8121,11 @@
         "es": "Audacia de Dodge"
       },
       "description": {
-        "fr": "Audace de Dodge :\n• À chaque début de tour, le porteur se téléporte ou échange de position sur une case adjacente aléatoire et gagne 1 PM et 10% Critique, ou n'est pas déplacé et gagne 40 de Fuite et de Dommages Poussée, pendant 1 tour.",
-        "en": "Dodge's Audacity:\n• At the start of each turn, the bearer teleports or switches places to a random adjacent cell and gains 1 MP and 10% Critical, or is not moved and gains 40 Dodge and Pushback Damage, for 1 turn.",
-        "pt": "Audácia de Dodge:\n• No começo de cada turno, o portador se teletransporta ou troca de posição para uma célula adjacente aleatória e ganha 1 PM e 10% de crítico, ou não é deslocado e ganha 40 de fuga e de danos de empurrão, durante 1 turno.",
-        "de": "Kühnheit von Dodge:\n• Zu Beginn jeder Runde begibt sich der Träger per Teleportation oder Platztausch auf ein zufälliges angrenzendes Feld und erhält 1 Runde lang 1 BP und 10 % Chance auf kritische Treffer oder er ändert seine Position nicht und erhält stattdessen 40 Ausweichen und Schubsschaden.",
-        "es": "Audacia de Dodge:\n• Al principio de cada turno, el portador se teletransporta o intercambia posición en una casilla adyacente aleatoria y gana 1 PM y 10% de críticos, o no se desplaza y gana 40 de huida y daños de empuje, durante 1 turno."
+        "fr": "{{spell,11368,1::Audace de Dodge}} :\n• À chaque début de tour, le porteur se téléporte ou échange de position sur une case adjacente aléatoire et gagne 1 PM et 10% Critique, ou n'est pas déplacé et gagne 40 de Fuite et de Dommages Poussée, pendant 1 tour.",
+        "en": "{{spell,11368,1::Dodge's Audacity}}:\n• At the start of each turn, the bearer teleports or switches places to a random adjacent cell and gains 1 MP and 10% Critical, or is not moved and gains 40 Dodge and Pushback Damage, for 1 turn.",
+        "pt": "{{spell,11368,1::Audácia de Dodge}}:\n• No começo de cada turno, o portador se teletransporta ou troca de posição para uma célula adjacente aleatória e ganha 1 PM e 10% de crítico, ou não é deslocado e ganha 40 de fuga e de danos de empurrão, durante 1 turno.",
+        "de": "{{spell,11368,1::Kühnheit von Dodge}}:\n• Zu Beginn jeder Runde begibt sich der Träger per Teleportation oder Platztausch auf ein zufälliges angrenzendes Feld und erhält 1 Runde lang 1 BP und 10 % Chance auf kritische Treffer oder er ändert seine Position nicht und erhält stattdessen 40 Ausweichen und Schubsschaden.",
+        "es": "{{spell,11368,1::Audacia de Dodge}}:\n• Al principio de cada turno, el portador se teletransporta o intercambia posición en una casilla adyacente aleatoria y gana 1 PM y 10% de críticos, o no se desplaza y gana 40 de huida y daños de empuje, durante 1 turno."
       }
     }
   },
@@ -8172,8 +8150,8 @@
       "criticalChance": -15,
       "dodge": -60,
       "pushbackResist": 30,
-      "meleeResistPer": 10,
-      "spellDamagePer": 2
+      "spellDamagePer": 2,
+      "meleeResistPer": 10
     },
     "specialEffect": {
       "name": {
@@ -8184,11 +8162,11 @@
         "es": "Valentía de la Señorita Jhessica"
       },
       "description": {
-        "fr": "Courage de Dame Jhessica :\n• À chaque fin de tour, le porteur retire 60 de Fuite aux ennemis à son contact et gagne 1% de dommages aux sorts pour chaque ennemi touché pendant 1 tour.",
-        "en": "Lady Jhessica's Courage:\n• At the end of each turn, the bearer removes 60 Dodge from adjacent enemies and gains 1% spell damage for each enemy hit for 1 turn.",
-        "pt": "Coragem de Lady Jhéssica:\n• No final de cada turno, o portador retira 60 de fuga dos inimigos em contato com ele e ganha 1% de danos de feitiços para cada inimigo atingido durante 1 turno.",
-        "de": "Mut von Madame Jhessica:\n• Am Ende jeder Runde entzieht der Träger 1 Runde lang Gegnern in Reichweite 60 Ausweichen und sein Zauberschaden erhöht sich um 1 % pro getroffenem Gegner.",
-        "es": "Valentía de la Señorita Jhessica:\n• Al final de cada turno, el portador retira 60 de huida a los enemigos en contacto con él y gana un 1% de daños a los hechizos por cada enemigo alcanzado durante 1 turno."
+        "fr": "{{spell,11369,1::Courage de Dame Jhessica}} :\n• À chaque fin de tour, le porteur retire 60 de Fuite aux ennemis à son contact (cumulable 1 fois) et gagne 1% de dommages aux sorts pour chaque ennemi touché pendant 2 tours (cumulable 4 fois).",
+        "en": "{{spell,11369,1::Lady Jhessica's Courage}}:\n• At the end of each turn, the bearer removes 60 Dodge from adjacent enemies (stackable 1 time) and gains 1% spell damage for each enemy hit for 2 turns (stackable 4 times).",
+        "pt": "{{spell,11369,1::Coragem de Lady Jhéssica}}:\n• No final de cada turno, o portador retira 60 de fuga dos inimigos em contato com ele (acumula até 1 vez) e ganha 1% de danos de feitiços para cada inimigo atingido durante 2 turnos (acumula até 4 vezes).",
+        "de": "{{spell,11369,1::Mut von Madame Jhessica}}:\n• Am Ende jeder Runde entzieht der Träger 2 Runden lang Gegnern in Reichweite 60 Ausweichen (1-mal kumulierbar) und sein Zauberschaden erhöht sich um 1 % pro getroffenem Gegner (4-mal kumulierbar).",
+        "es": "{{spell,11369,1::Valentía de la Señorita Jhessica}}:\n• Al final de cada turno, el portador retira 60 de huida a los enemigos en contacto con él (acumulable 1 vez) y gana un 1% de daños a los hechizos por cada enemigo alcanzado durante 2 turnos (acumulable 4 veces)."
       }
     }
   },
@@ -8356,11 +8334,11 @@
       "wisdom": 50,
       "power": 100,
       "summon": 2,
-      "neutralDamage": 10,
-      "earthDamage": 10,
-      "fireDamage": 10,
-      "waterDamage": 10,
-      "airDamage": 10,
+      "neutralDamage": 15,
+      "earthDamage": 15,
+      "fireDamage": 15,
+      "waterDamage": 15,
+      "airDamage": 15,
       "initiative": 500,
       "lock": 20,
       "apResist": -15,
@@ -8377,11 +8355,11 @@
         "es": "Cadenas de la Tiranía"
       },
       "description": {
-        "fr": "Fers de la Tyrannie :\n• À chaque fin de tour, le porteur attire les entités à 3 cases ou moins alignés à lui. S'il n'y a aucune entité à son contact, il devient Indéplaçable jusqu'au début de son prochain tour. L'état est retiré s'il subit des dommages.",
-        "en": "Shackles of Tyranny:\n• At the end of each turn, the bearer attracts entities in a straight line with them and within 3 cells or less. If there are no entities adjacent to the bearer, the bearer becomes Unmovable until the start of their next turn. The state is removed if they suffer damage.",
-        "pt": "Ferros da Tirania:\n• No final de cada turno, o carregador atrai entidades a até 3 células alinhadas a ele. Se não houver nenhuma entidade em contato com ele, ele ficará Irremovível até o início de seu próximo turno. O estado será retirado se ele sofrer danos.",
-        "de": "Eisen der Tyrannei:\n• Am Ende einer jeden Runde zieht der Träger alle Einheiten zu sich heran, die 3 Felder oder weniger in einer Linie zu ihm stehen Wenn sich keine Einheit in Reichweite befindet, wird er bis zum Beginn seiner nächsten Runde Unverrückbar. Der Zustand wird rückgängig gemacht, wenn er Schaden erleidet.",
-        "es": "Cadenas de la Tiranía:\n• Al final de cada turno, el portador atrae a las entidades a 3 casillas o menos alineadas con él. Si no hay ninguna entidad en su contacto, se vuelve indesplazable hasta el inicio de su próximo turno. El estado se retira si sufre daños."
+        "fr": "{{spell,15984,1::Fers de la Tyrannie}} :\n• À chaque fin de tour, le porteur attire les entités à 3 cases ou moins alignés à lui. S'il n'y a aucune entité à son contact, il devient Indéplaçable jusqu'au début de son prochain tour. L'état est retiré s'il subit des dommages.",
+        "en": "{{spell,15984,1::Shackles of Tyranny}}:\n• At the end of each turn, the bearer attracts entities within 3 cells or less of them and in a straight line with them. If there are no entities adjacent to the bearer, the bearer becomes Unmovable until the start of their next turn. The state is removed if they suffer damage.",
+        "pt": "{{spell,15984,1::Ferros da Tirania}}:\n• No final de cada turno, o portador atrai entidades a até 3 células alinhadas a ele. Se não houver nenhuma entidade em contato com ele, ele ficará Irremovível até o início de seu próximo turno. O estado será retirado se ele sofrer danos.",
+        "de": "{{spell,15984,1::Eisen der Tyrannei}}:\n• Am Ende einer jeden Runde zieht der Träger alle Einheiten zu sich heran, die maximal 3 Felder von ihm entfernt in einer Linie zu ihm stehen. Wenn sich keine Einheit in Reichweite befindet, wird er bis zum Beginn seiner nächsten Runde Unverrückbar. Der Zustand wird rückgängig gemacht, wenn er Schaden erleidet.",
+        "es": "{{spell,15984,1::Cadenas de la Tiranía}}:\n• Al final de cada turno, el portador atrae a las entidades a 3 casillas o menos alineadas con él. Si no hay ninguna entidad en su contacto, se vuelve indesplazable hasta el inicio de su próximo turno. El estado se retira si sufre daños."
       }
     }
   },
@@ -8765,9 +8743,9 @@
       "fireResistPer": 12,
       "airResistPer": 9,
       "waterResistPer": -3,
+      "waterResist": -11,
       "dodge": 9,
-      "pushbackDamage": 30,
-      "waterResist": -11
+      "pushbackDamage": 30
     }
   },
   "T9": {
@@ -9159,6 +9137,130 @@
       "lock": 6,
       "dodge": 6,
       "pushbackResist": 15
+    }
+  },
+  "Yj": {
+    "id": "Yj",
+    "idDofusDB": 34701,
+    "idDofusBook": 34701,
+    "name": {
+      "fr": "Pagne usé",
+      "en": "Worn Sarong",
+      "pt": "Tanga Gasta",
+      "de": "Abgetragener Lendenschurz",
+      "es": "Taparrabos desgastado"
+    },
+    "level": 8,
+    "panoply": "8v",
+    "category": "belt",
+    "subCategory": "belt",
+    "stats": {
+      "pods": 300
+    }
+  },
+  "Yd": {
+    "id": "Yd",
+    "idDofusDB": 34719,
+    "idDofusBook": 34719,
+    "name": {
+      "fr": "Sari des Charbosaures",
+      "en": "Charcosaur Sari",
+      "pt": "Sári dos Carvossauros",
+      "de": "Sari der Kohlensaurier",
+      "es": "Sari de carbosaurio"
+    },
+    "level": 11,
+    "panoply": "8t",
+    "category": "belt",
+    "subCategory": "belt",
+    "stats": {
+      "vitality": 15,
+      "damage": 2,
+      "fireResistPer": 3,
+      "waterResistPer": -3
+    }
+  },
+  "Yb": {
+    "id": "Yb",
+    "idDofusDB": 34735,
+    "idDofusBook": 34735,
+    "name": {
+      "fr": "Sari Thalassydre",
+      "en": "Hydragon Sari",
+      "pt": "Sári Talassidra",
+      "de": "Wasserhydra-Sari",
+      "es": "Sari de hídrada"
+    },
+    "level": 38,
+    "panoply": "8u",
+    "category": "belt",
+    "subCategory": "belt",
+    "stats": {
+      "vitality": 40,
+      "criticalChance": 4,
+      "damage": 6,
+      "waterResistPer": 3,
+      "fireResistPer": -3
+    }
+  },
+  "XE": {
+    "id": "XE",
+    "idDofusDB": 34737,
+    "idDofusBook": 34737,
+    "name": {
+      "fr": "Sari de Guira",
+      "en": "Guira Sari",
+      "pt": "Sári de Guira",
+      "de": "Guiras Sari",
+      "es": "Sari de Guira"
+    },
+    "level": 200,
+    "panoply": "8w",
+    "category": "belt",
+    "subCategory": "belt",
+    "stats": {
+      "vitality": 400,
+      "intelligence": 40,
+      "wisdom": 40,
+      "power": 60,
+      "criticalChance": 6,
+      "fireDamage": 10,
+      "prospecting": 15,
+      "earthResistPer": 4,
+      "fireResistPer": 12,
+      "airResistPer": 4,
+      "waterResistPer": -6,
+      "criticalDamage": 25
+    }
+  },
+  "XU": {
+    "id": "XU",
+    "idDofusDB": 34753,
+    "idDofusBook": 34753,
+    "name": {
+      "fr": "Sari de Tiama",
+      "en": "Tiama Sari",
+      "pt": "Sári de Tiama",
+      "de": "Tiamas Sari",
+      "es": "Sari de Tiama"
+    },
+    "level": 200,
+    "panoply": "8B",
+    "category": "belt",
+    "subCategory": "belt",
+    "stats": {
+      "vitality": 400,
+      "chance": 40,
+      "wisdom": 40,
+      "power": 40,
+      "criticalChance": 10,
+      "waterDamage": 18,
+      "heal": 10,
+      "prospecting": 15,
+      "earthResistPer": 6,
+      "airResistPer": 6,
+      "apResist": -15,
+      "mpResist": 15
     }
   }
 }

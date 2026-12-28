@@ -37,8 +37,8 @@ export default {
     showLess: "Montrer moins",
 
     displayItems: "Afficher",
-    panoBonusLessThan3: "Bonus de Panoplies < 3",
-    panopliesBonus: "Bonus de Panoplie",
+    panoBonusLessThan3: "Nombre de Panoplies < 2",
+    panopliesBonus: "Nombre de Panoplies",
 
     panoplies: "Panoplies",
     onlySelected: "Sélectionnées",

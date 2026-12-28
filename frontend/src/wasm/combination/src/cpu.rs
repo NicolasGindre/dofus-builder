@@ -126,7 +126,8 @@ pub fn best_combo_cpu_impl(
         // log(format!("touched: {:?}", touched));
 
         // add panoply bonuses (array lookups only)
-        let mut panoplies_bonus: usize = 0;
+        // let mut panoplies_bonus: usize = 0;
+        let mut active_panoplies = 0u32;
 
         for &pid in &touched {
             let count = pcount[pid] as usize;
@@ -136,7 +137,8 @@ pub fn best_combo_cpu_impl(
                 // let idx = count.min(pano_stats.len()) - 1; // clamp
                 build_stats += &pano_stats[count - 1];
 
-                panoplies_bonus += count.saturating_sub(1);
+                // panoplies_bonus += count.saturating_sub(1);
+                active_panoplies += 1;
             }
         }
         // log(format!("panoplies_bonus: {:?}", panoplies_bonus));
@@ -178,7 +180,7 @@ pub fn best_combo_cpu_impl(
             if let Some(req) = &item.requirement {
                 match req {
                     Requirement::PanopliesBonusLessThan { value } => {
-                        if panoplies_bonus >= *value {
+                        if active_panoplies > 1 {
                             skip_build = true;
                             break;
                         }

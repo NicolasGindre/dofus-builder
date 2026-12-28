@@ -5511,15 +5511,7 @@
       "effects": [
         {
           "type": "damage",
-          "element": "air",
-          "min": 12,
-          "max": 42,
-          "minCrit": 17,
-          "maxCrit": 47
-        },
-        {
-          "type": "heal",
-          "element": "fire",
+          "element": "neutral",
           "min": 12,
           "max": 42,
           "minCrit": 17,
@@ -9653,19 +9645,11 @@
       "effects": [
         {
           "type": "steal",
-          "element": "fire",
+          "element": "neutral",
           "min": 3,
           "max": 7,
           "minCrit": 5,
           "maxCrit": 9
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 7,
-          "max": 11,
-          "minCrit": 9,
-          "maxCrit": 13
         }
       ]
     }
@@ -9946,14 +9930,6 @@
           "max": 22,
           "minCrit": 23,
           "maxCrit": 32
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 13,
-          "max": 22,
-          "minCrit": 23,
-          "maxCrit": 32
         }
       ]
     }
@@ -10046,14 +10022,6 @@
           "max": 27,
           "minCrit": 18,
           "maxCrit": 32
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 9,
-          "max": 23,
-          "minCrit": 14,
-          "maxCrit": 28
         }
       ]
     }
@@ -10631,14 +10599,6 @@
           "max": 40,
           "minCrit": 26,
           "maxCrit": 45
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 1,
-          "max": 80,
-          "minCrit": 6,
-          "maxCrit": 85
         }
       ]
     }
@@ -11875,14 +11835,6 @@
       "critChance": 30,
       "effects": [
         {
-          "type": "heal",
-          "element": "fire",
-          "min": 8,
-          "max": 12,
-          "minCrit": 13,
-          "maxCrit": 17
-        },
-        {
           "type": "other",
           "element": "apReduce",
           "min": -1,
@@ -13003,14 +12955,6 @@
           "max": 35,
           "minCrit": 26,
           "maxCrit": 50
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 1,
-          "max": 100,
-          "minCrit": 16,
-          "maxCrit": 115
         }
       ]
     }
@@ -15397,20 +15341,6 @@
       "power": 20,
       "summon": 1,
       "heal": 15
-    },
-    "weaponEffect": {
-      "cost": 4,
-      "critChance": 25,
-      "effects": [
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 11,
-          "max": 30,
-          "minCrit": 21,
-          "maxCrit": 40
-        }
-      ]
     }
   },
   "3T": {
@@ -19756,7 +19686,7 @@
       "effects": [
         {
           "type": "steal",
-          "element": "neutral",
+          "element": "bestElem",
           "min": 5,
           "max": 6,
           "minCrit": 10,
@@ -21665,14 +21595,6 @@
           "max": 44,
           "minCrit": 38,
           "maxCrit": 54
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 51,
-          "max": 100,
-          "minCrit": 61,
-          "maxCrit": 110
         }
       ]
     }
@@ -24833,27 +24755,11 @@
       "effects": [
         {
           "type": "steal",
-          "element": "fire",
+          "element": "neutral",
           "min": 9,
           "max": 12,
           "minCrit": 12,
           "maxCrit": 15
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 12,
-          "max": 17,
-          "minCrit": 15,
-          "maxCrit": 20
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 12,
-          "max": 17,
-          "minCrit": 15,
-          "maxCrit": 20
         }
       ]
     }
@@ -24892,27 +24798,11 @@
       "effects": [
         {
           "type": "steal",
-          "element": "fire",
+          "element": "neutral",
           "min": 11,
           "max": 15,
           "minCrit": 17,
           "maxCrit": 21
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 26,
-          "max": 30,
-          "minCrit": 32,
-          "maxCrit": 36
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 26,
-          "max": 30,
-          "minCrit": 32,
-          "maxCrit": 36
         }
       ]
     }
@@ -25842,20 +25732,6 @@
     "subCategory": "sword",
     "stats": {
       "vitality": 20
-    },
-    "weaponEffect": {
-      "cost": 3,
-      "critChance": 5,
-      "effects": [
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 11,
-          "max": 15,
-          "minCrit": 12,
-          "maxCrit": 16
-        }
-      ]
     }
   },
   "Sq": {
@@ -27729,8 +27605,8 @@
       "waterDamage": 20,
       "airDamage": 20,
       "lock": 20,
-      "apResist": -30,
-      "mpResist": -30
+      "apReduction": -20,
+      "mpReduction": -20
     },
     "weaponEffect": {
       "cost": 6,
@@ -27771,11 +27647,11 @@
         "es": "Apetito de Cocobur"
       },
       "description": {
-        "fr": "Appétit de Crocobur :\n• À chaque début de tour, le porteur s'inflige 15 de dommages dans son meilleur élément d'attaque pour infliger les mêmes dommages en vol de vie aux entités à son contact à la fin de son tour. Soigne également les attaquants de 7% des dommages occasionnés aux ennemis touchés jusqu'au prochain tour du porteur (cumulable 1 fois).",
-        "en": "Crocobur's Appetite:\n• At the start of each turn, the bearer inflicts 15 damage on themself in their best attack element to inflict the same amount of health-steal damage on adjacent entities at the end of the bearer's turn. Also heals attackers by 7% of damage inflicted on enemies hit until the bearer's next turn (stackable 1 time).",
-        "pt": "Apetite da Crocálibur:\n• No começo de cada turno, o portador inflige a si mesmo 15 de danos em seu melhor elemento de ataque para infligir os mesmos danos em roubo de vida às entidades em contato com ele ao final do turno. Também cura os atacantes em 7% dos danos infligidos aos inimigos atingidos até o próximo turno do portador (acumula 1 vez).",
-        "de": "Appetit von Crocobur:\n• Zu Beginn jeder Runde fügt sich der Träger selbst 15 Schaden in seinem besten Angriffselement zu, um Einheiten in Reichweite am Ende seiner Runde durch LP-Diebstahl Schaden in gleicher Höhe zuzufügen. Außerdem werden Angreifer bis zur nächsten Runde des Trägers um 7 % des getroffenen Gegnern zugefügten Schadens geheilt (1-mal kumulierbar).",
-        "es": "Apetito de Cocobur:\n• Al principio de cada turno, el portador se inflige 15 de daño con su mejor elemento de ataque e inflige el mismo daño con robo de vida a las entidades en contacto con él al final de su turno. Cura también a los atacantes un 7% de los daños ocasionados a los enemigos alcanzados hasta el siguiente turno del portador (acumulable 1 vez)."
+        "fr": "{{spell,11352,1::Appétit de Crocobur}} :\n• À chaque début de tour, le porteur s'inflige 15 de dommages dans son meilleur élément d'attaque pour infliger les mêmes dommages en vol de vie aux entités à son contact à la fin de son tour. Soigne également les attaquants de 7% des dommages occasionnés aux ennemis touchés pendant 2 tours (cumulable 1 fois).",
+        "en": "{{spell,11352,1::Crocobur's Appetite}}:\n• At the start of each turn, the bearer inflicts 15 damage on themself in their best attack element to inflict the same amount of health-steal damage on adjacent entities at the end of the bearer's turn. Also heals attackers by 7% of damage inflicted on enemies hit for 2 turns (stackable 1 time).",
+        "pt": "{{spell,11352,1::Apetite da Crocálibur}}:\n• A cada início de turno, o portador inflige a si mesmo 15 de danos em seu melhor elemento de ataque para infligir os mesmos danos em roubo de vida às entidades em contato com ele ao final do turno. Também cura os atacantes em 7% dos danos infligidos aos inimigos atingidos por 2 turnos (acumula 1 vez).",
+        "de": "{{spell,11352,1::Appetit von Crocobur}}:\n• Zu Beginn jeder Runde fügt sich der Träger selbst 15 Schaden in seinem besten Angriffselement zu, um Einheiten in Reichweite am Ende seiner Runde durch LP-Diebstahl Schaden in gleicher Höhe zuzufügen. Außerdem werden Angreifer 2 Runden lang um 7 % des getroffenen Gegnern zugefügten Schadens geheilt (1-mal kumulierbar).",
+        "es": "{{spell,11352,1::Apetito de Cocobur}}:\n• Al principio de cada turno, el portador se inflige 15 de daños con su mejor elemento de ataque e inflige los mismos daños en robo de vida a las entidades en contacto con él al final de su turno. Cura también a los atacantes un 7% de los daños ocasionados a los enemigos alcanzados durante 2 turnos (acumulable 1 vez)."
       }
     }
   },
@@ -27813,7 +27689,7 @@
           "element": "bestElem",
           "min": 30,
           "max": 0,
-          "minCrit": 33,
+          "minCrit": 36,
           "maxCrit": 0
         }
       ]
@@ -27827,11 +27703,11 @@
         "es": "Destino Fatídico"
       },
       "description": {
-        "fr": "Destin Fatidique :\n• À chaque fin de tour, le porteur partage les dommages entre les ennemis dans un carré de taille 1 et augmente les dommages qu'ils subissent de 6% pendant 2 tours (cumulable 1 fois). Il gagne également 10 de Tacle pendant 1 tour pour chaque ennemi touché.",
-        "en": "Fateful Destiny:\n• At the end of each turn, the bearer shares damage between enemies in a 1-cell square and increases the damage they suffer by 6% for 2 turns (stackable 1 time). The bearer also gains 10 Lock for 1 turn for each enemy hit.",
-        "pt": "Destino Fatídico:\n• No fim de cada turno, o portador divide os danos entre os inimigos em um quadrado de tamanho 1 e aumenta os danos que eles sofreram em 6% durante 2 turnos (acumula 1 vez). Ele também ganha 10 de bloqueio durante 1 turno para cada inimigo atingido.",
-        "de": "Schicksalhafte Bestimmung:\n• Am Ende jeder Runde teilt der Träger den Schaden auf die Gegner in einem Quadrat der Größe 1 auf und erhöht den Schaden, den sie erleiden, 2 Runden lang um 6 % (1-mal kumulierbar). Er erhält außerdem 1 Runde lang 10 Blocken pro getroffenem Gegner.",
-        "es": "Destino Fatídico:\n• Al final de cada turno, el portador reparte el daño entre los enemigos en un cuadrado de tamaño 1 y aumenta el daño que reciben en un 6% durante 2 turnos (acumulable 1 vez). También gana 10 de placaje durante 1 turno por cada enemigo alcanzado."
+        "fr": "{{spell,11354,1::Destin Fatidique}} :\n• À chaque fin de tour, le porteur partage les dommages entre les ennemis dans un carré de taille 1 et augmente les dommages qu'ils subissent de 6% pendant 2 tours (cumulable 1 fois). Il gagne également 10 de Tacle pendant 1 tour pour chaque ennemi touché.",
+        "en": "{{spell,11354,1::Fateful Destiny}}:\n• At the end of each turn, the bearer shares damage between enemies in a 1-cell square and increases the damage they suffer by 6% for 2 turns (stackable 1 time). The bearer also gains 10 Lock for 1 turn for each enemy hit.",
+        "pt": "{{spell,11354,1::Destino Fatídico}}:\n• No fim de cada turno, o portador divide os danos entre os inimigos em um quadrado de tamanho 1 e aumenta os danos que eles sofrem em 6% durante 2 turnos (acumula 1 vez). Ele também ganha 10 de bloqueio durante 1 turno para cada inimigo atingido.",
+        "de": "{{spell,11354,1::Schicksalhafte Bestimmung}}:\n• Am Ende jeder Runde teilt der Träger den Schaden auf die Gegner in einem quadratischen Bereich der Größe 1 auf und erhöht den Schaden, den sie erleiden, 2 Runden lang um 6 % (1-mal kumulierbar). Er erhält außerdem 1 Runde lang 10 Blocken pro getroffenem Gegner.",
+        "es": "{{spell,11354,1::Destino Fatídico}}:\n• Al final de cada turno, el portador reparte los daños entre los enemigos en un cuadrado de tamaño 1 y aumenta los daños que reciben en un 6% durante 2 turnos (acumulable 1 vez). También gana 10 de placaje durante 1 turno por cada enemigo alcanzado."
       }
     }
   },
@@ -27851,9 +27727,10 @@
     "subCategory": "wand",
     "stats": {
       "vitality": 400,
-      "chance": 120,
+      "chance": 60,
       "wisdom": 50,
-      "waterDamage": 10,
+      "power": 60,
+      "damage": 10,
       "waterResistPer": 10,
       "dodge": 20,
       "lock": -40,
@@ -27866,7 +27743,7 @@
       "effects": [
         {
           "type": "damage",
-          "element": "water",
+          "element": "bestElem",
           "min": 38,
           "max": 44,
           "minCrit": 48,
@@ -27889,11 +27766,11 @@
         "es": "Frío de Novimiembro"
       },
       "description": {
-        "fr": "Froid de Novamaire :\n• À chaque fin de tour, le porteur retire 1 PA aux ennemis à son contact pendant 1 tour (cumulable 1 fois).\n• Lorsqu'un combattant ennemi est achevé, le porteur gagne 1 PA pendant 1 tour (cumulable 2 fois).\n• Lorsque le porteur achève un combattant ennemi, il pose un glyphe-aura qui rend les alliés invisibles pendant 1 tour dans un cercle de taille 3.",
-        "en": "Novamaire Cold:\n• At the end of each turn, the bearer removes 1 AP from adjacent enemies for 1 turn (stackable 1 time).\n• When an enemy fighter is finished off, the bearer gains 1 AP for 1 turn (stackable 2 times).\n• When the bearer finishes off an enemy fighter, they place a glyph-aura that makes allies Invisible for 1 turn in a 3-cell circle.",
-        "pt": "Frio de Novemeiro:\n• No final de cada turno, o portador retira 1 PA dos inimigos em contato com ele durante 1 turno (acumula 1 vez).\n• Ao derrotar um combatente inimigo, o portador ganha 1 PA durante 1 turno (acumula até 2 vezes).\n• Ao derrotar um combatente inimigo, o portador coloca um glifo-aura que deixa os aliados invisíveis durante 1 turno em um círculo de tamanho 3.",
-        "de": "Kälte von Novamaire:\n• Am Ende jeder Runde entzieht der Träger 1 Runde lang Gegnern in Reichweite 1 AP (1-mal kumulierbar).\n• Wenn ein gegnerischer Kämpfer besiegt wird, erhält der Träger 1 Runde lang 1 AP (2-mal kumulierbar).\n• Wenn der Träger einen gegnerischen Kämpfer besiegt, platziert er eine Aura-Glyphe, die seine Verbündeten im Umkreis von 3 Feldern 1 Runde lang unsichtbar macht.",
-        "es": "Frío de Novimiembro:\n• Al final de cada turno, el portador retira 1 PA a los enemigos en contacto con él durante 1 turno (acumulable 1 vez).\n• Cuando un luchador enemigo es eliminado, el portador gana 1 PA durante 1 turno (acumulable 2 veces).\n• Cuando el portador acaba con un luchador enemigo, coloca un glifo aura que vuelve invisibles a los aliados durante 1 turno en un círculo de tamaño 3."
+        "fr": "{{spell,12147,1::Froid de Novamaire}} :\n• À chaque fin de tour, le porteur retire 1 PA aux ennemis à son contact pendant 1 tour (cumulable 1 fois).\n• Lorsqu'un combattant ennemi est achevé, le porteur gagne 1 PA pendant 1 tour (cumulable 2 fois).\n• Lorsque le porteur achève un combattant ennemi, il pose un glyphe-aura qui rend les alliés invisibles pendant 1 tour dans un cercle de taille 3.",
+        "en": "{{spell,12147,1::Novamaire Cold}}:\n• At the end of each turn, the bearer removes 1 AP from adjacent enemies for 1 turn (stackable 1 time).\n• When an enemy fighter is finished off, the bearer gains 1 AP for 1 turn (stackable 2 times).\n• When the bearer finishes off an enemy fighter, they place a glyph-aura that makes allies Invisible for 1 turn in a 3-cell circle.",
+        "pt": "{{spell,12147,1::Frio de Novemeiro}}:\n• No final de cada turno, o portador retira 1 PA dos inimigos em contato com ele durante 1 turno (acumula até 1 vez).\n• Ao derrotar um combatente inimigo, o portador ganha 1 PA durante 1 turno (acumula até 2 vezes).\n• Ao derrotar um combatente inimigo, o portador coloca um glifo-aura que deixa os aliados invisíveis durante 1 turno em um círculo de tamanho 3.",
+        "de": "{{spell,12147,1::Kälte von Novamaire}}:\n• Am Ende jeder Runde entzieht der Träger 1 Runde lang Gegnern in Reichweite 1 AP (1-mal kumulierbar).\n• Wenn ein gegnerischer Kämpfer besiegt wird, erhält der Träger 1 Runde lang 1 AP (2-mal kumulierbar).\n• Wenn der Träger einen gegnerischen Kämpfer besiegt, platziert er eine Aura-Glyphe, die seine Verbündeten im Umkreis von 3 Feldern 1 Runde lang unsichtbar macht.",
+        "es": "{{spell,12147,1::Frío de Novimiembro}}:\n• Al final de cada turno, el portador retira 1 PA a los enemigos en contacto con él durante 1 turno (acumulable 1 vez).\n• Cuando un luchador enemigo es eliminado, el portador gana 1 PA durante 1 turno (acumulable 2 veces).\n• Cuando el portador acaba con un luchador enemigo, coloca un glifo aura que vuelve invisibles a los aliados durante 1 turno en un círculo de tamaño 3."
       }
     }
   },
@@ -27913,11 +27790,12 @@
     "subCategory": "bow",
     "stats": {
       "vitality": 350,
-      "agility": 120,
+      "agility": 60,
       "wisdom": 60,
+      "power": 60,
       "criticalChance": 10,
       "range": 1,
-      "airDamage": 10,
+      "damage": 10,
       "airResistPer": 10,
       "mpResist": -20,
       "pushbackDamage": 30
@@ -27928,7 +27806,7 @@
       "effects": [
         {
           "type": "damage",
-          "element": "air",
+          "element": "bestElem",
           "min": 36,
           "max": 45,
           "minCrit": 51,
@@ -27951,11 +27829,11 @@
         "es": "Pluma de Buhorado"
       },
       "description": {
-        "fr": "Plume de Buhorado :\n• Lorsque le porteur effectue un coup critique, il gagne 10 de Dommages Poussée pendant 3 tours (cumulable 10 fois).",
-        "en": "Buhorado Feather:\n• When the bearer lands a critical hit, they gain 10 Pushback Damage for 3 turns (stackable 10 times).",
-        "pt": "Pena de Buhorado:\n• Quando o portador efetua um golpe crítico, ele recebe 10 de danos de empurrão por 3 turnos, que podem ser acumulados 10 vezes.",
-        "de": "Buhorado-Feder:\n• Wenn der Träger einen kritischen Treffer landet, erhält er 3 Runden lang 10 Schubsschaden (10-mal kumulierbar).",
-        "es": "Pluma de Buhorado:\n• Cuando el portador asesta un golpe crítico, gana 10 de daños de empuje durante 3 turnos, acumulable 10 veces."
+        "fr": "{{spell,11357,1::Plume de Buhorado}} :\n• Lorsque le porteur effectue un coup critique, il gagne 10 de Dommages Poussée pendant 3 tours.",
+        "en": "{{spell,11357,1::Buhorado Feather}}:\n• When the bearer lands a critical hit, they gain 10 Pushback Damage for 3 turns.",
+        "pt": "{{spell,11357,1::Pena de Buhorado}}:\n• Quando o portador efetua um golpe crítico, ele recebe 10 de danos de empurrão por 3 turnos.",
+        "de": "{{spell,11357,1::Buhorado-Feder}}:\n• Wenn der Träger einen kritischen Treffer landet, erhält er 3 Runden lang 10 Schubsschaden.",
+        "es": "{{spell,11357,1::Pluma de Buhorado}}:\n• Cuando el portador asesta un golpe crítico, gana 10 de daños de empuje durante 3 turnos."
       }
     }
   },
@@ -28258,11 +28136,12 @@
     "subCategory": "axe",
     "stats": {
       "vitality": 450,
-      "intelligence": 120,
+      "intelligence": 60,
       "wisdom": 50,
+      "power": 60,
       "criticalChance": 5,
       "range": -2,
-      "fireDamage": 10,
+      "damage": 10,
       "heal": -40,
       "initiative": 500,
       "fireResistPer": 10,
@@ -28275,11 +28154,19 @@
       "effects": [
         {
           "type": "damage",
-          "element": "fire",
-          "min": 46,
-          "max": 55,
-          "minCrit": 66,
-          "maxCrit": 75
+          "element": "bestElem",
+          "min": 37,
+          "max": 43,
+          "minCrit": 47,
+          "maxCrit": 53
+        },
+        {
+          "type": "steal",
+          "element": "bestElem",
+          "min": 10,
+          "max": 13,
+          "minCrit": 20,
+          "maxCrit": 23
         }
       ]
     },
@@ -28292,11 +28179,11 @@
         "es": "Guerra de Desgaste"
       },
       "description": {
-        "fr": "Guerre de Positions :\n• À chaque fin de tour, le porteur retire 2 PM aux ennemis à son contact pendant 1 tour (cumulable 1 fois).\n• Lorsqu'un combattant ennemi est achevé, le porteur gagne 1 PM jusqu'à la fin du combat (cumulable 5 fois).",
-        "en": "Attrition Warfare:\n• At the end of each turn, the bearer removes 2 MP from adjacent enemies for 1 turn (stackable 1 time).\n• When an enemy fighter is finished off, the bearer gains 1 MP until the end of the fight (stackable 5 times).",
-        "pt": "Guerra de Posição:\n• No final de cada turno, o portador retira 2 PM dos inimigos em contato com ele durante 1 turno (acumula 1 vez).\n• Ao derrotar um combatente inimigo, o portador ganha 1 PM até o fim do combate (acumula até 5 vezes).",
-        "de": "Stellungskrieg:\n• Am Ende jeder Runde entzieht der Träger 1 Runde lang Gegnern in Reichweite 2 BP (1-mal kumulierbar).\n• Wenn ein gegnerischer Kämpfer besiegt wird, erhält der Träger bis zum Ende des Kampfes 1 BP (5-mal kumulierbar).",
-        "es": "Guerra de Desgaste:\n• Al final de cada turno, el portador retira 2 PM a los enemigos en contacto con él durante 1 turno (acumulable 1 vez).\n• Cuando un luchador enemigo es eliminado, el portador gana 1 PM hasta el final del combate (acumulable 5 veces)."
+        "fr": "{{spell,15739,1::Guerre de Positions}} :\n• À chaque fin de tour, le porteur retire 2 PM aux ennemis à son contact pendant 1 tour (cumulable 1 fois).\n• Lorsqu'un combattant ennemi est achevé, le porteur gagne 1 PM jusqu'à la fin du combat (cumulable 5 fois).",
+        "en": "{{spell,15739,1::Attrition Warfare}}:\n• At the end of each turn, the bearer removes 2 MP from adjacent enemies for 1 turn (stackable 1 time).\n• When an enemy fighter is finished off, the bearer gains 1 MP until the end of the fight (stackable 5 times).",
+        "pt": "{{spell,15739,1::Guerra de Posição}}:\n• No final de cada turno, o portador retira 2 PM dos inimigos em contato com ele durante 1 turno (acumula até 1 vez).\n• Ao derrotar um combatente inimigo, o portador ganha 1 PM até o fim do combate (acumula até 5 vezes).",
+        "de": "{{spell,15739,1::Stellungskrieg}}:\n• Am Ende jeder Runde entzieht der Träger 1 Runde lang Gegnern in Reichweite 2 BP (1-mal kumulierbar).\n• Wenn ein gegnerischer Kämpfer besiegt wird, erhält der Träger bis zum Ende des Kampfes 1 BP (5-mal kumulierbar).",
+        "es": "{{spell,15739,1::Guerra de Desgaste}}:\n• Al final de cada turno, el portador retira 2 PM a los enemigos en contacto con él durante 1 turno (acumulable 1 vez).\n• Cuando un luchador enemigo es eliminado, el portador gana 1 PM hasta el final del combate (acumulable 5 veces)."
       }
     }
   },
@@ -28336,32 +28223,32 @@
           "element": "earth",
           "min": 8,
           "max": 10,
-          "minCrit": 10,
-          "maxCrit": 12
+          "minCrit": 11,
+          "maxCrit": 13
         },
         {
           "type": "steal",
           "element": "fire",
           "min": 8,
           "max": 10,
-          "minCrit": 10,
-          "maxCrit": 12
+          "minCrit": 11,
+          "maxCrit": 13
         },
         {
           "type": "steal",
           "element": "water",
           "min": 8,
           "max": 10,
-          "minCrit": 10,
-          "maxCrit": 12
+          "minCrit": 11,
+          "maxCrit": 13
         },
         {
           "type": "steal",
           "element": "air",
           "min": 8,
           "max": 10,
-          "minCrit": 10,
-          "maxCrit": 12
+          "minCrit": 11,
+          "maxCrit": 13
         }
       ]
     },
@@ -28374,11 +28261,11 @@
         "es": "Prueba de la Balanza"
       },
       "description": {
-        "fr": "Épreuve de la Balance :\n• Lorsque le porteur subit une tentative de retrait de PA, de PM ou de Portée, il vole 2% de résistances à son attaquant pendant 2 tours (cumulable 4 fois).\n• Les effets ne peuvent pas être déclenchés par le porteur.",
-        "en": "Trial of the Scales:\n• When the bearer suffers an attempted AP, MP or Range reduction, they steal 2% resistance from their attacker for 2 turns (stackable 4 times).\n• The effects cannot be triggered by the bearer.",
-        "pt": "Prova da Balança:\n• Quando o portador sofre uma tentativa de retirada de PA, PM ou AL, ele rouba 2% de resistência de seu atacante por 2 turnos (acumula até 4 vezes).\n• Os efeitos não podem ser acionados pelo portador.",
-        "de": "Prüfung der Waage:\n• Wenn versucht wird, dem Träger AP, BP oder Reichweite zu entziehen, stiehlt er 2 Runden lang 2 % der Resistenzen seines Angreifers (4-mal kumulierbar).\n• Die Wirkungen können nicht durch den Träger ausgelöst werden.",
-        "es": "Prueba de la Balanza:\n• Cuando el portador sufre un intento de retirada de PA, PM o alcance, roba un 2% de resistencias a su atacante durante 2 turnos (acumulable 4 veces).\n• El portador no puede activar los efectos."
+        "fr": "{{spell,15996,1::Épreuve de la Balance}} :\n• Lorsque le porteur est entravé, il vole 2% de résistances à son attaquant pendant 2 tours (cumulable 4 fois).\n• Les effets ne peuvent pas être déclenchés par le porteur.",
+        "en": "{{spell,15996,1::Trial of the Scales}}:\n• When the bearer is debuffed, they steal 2% resistances from their attacker for 2 turns (stackable 4 times).\n• The effects cannot be triggered by the bearer.",
+        "pt": "{{spell,15996,1::Prova da Balança}}:\n• Quando o portador é entravado, ele rouba 2% de resistência de seu atacante por 2 turnos (acumula até 4 vezes).\n• Os efeitos não podem ser acionados pelo portador.",
+        "de": "{{spell,15996,1::Prüfung der Waage}}:\n• Wenn der Träger gefesselt wird, stiehlt er 2 Runden lang 2 % der Resistenzen seines Angreifers (4-mal kumulierbar).\n• Die Wirkungen können nicht durch den Träger ausgelöst werden.",
+        "es": "{{spell,15996,1::Prueba de la Balanza}}:\n• Cuando el portador es trabado, roba un 2% de resistencias a su atacante durante 2 turnos (acumulable 4 veces).\n• El portador no puede activar los efectos."
       }
     }
   },
@@ -28654,8 +28541,8 @@
       "fireDamage": 12,
       "fireResistPer": 10,
       "lock": 7,
-      "weaponDamagePer": 10,
-      "rangedDamagePer": -10
+      "rangedDamagePer": -10,
+      "weaponDamagePer": 10
     },
     "weaponEffect": {
       "cost": 5,
@@ -28693,8 +28580,8 @@
       "airDamage": 12,
       "airResistPer": 10,
       "lock": 7,
-      "weaponDamagePer": 10,
-      "rangedDamagePer": -10
+      "rangedDamagePer": -10,
+      "weaponDamagePer": 10
     },
     "weaponEffect": {
       "cost": 5,
@@ -28732,8 +28619,8 @@
       "waterDamage": 12,
       "waterResistPer": 10,
       "lock": 7,
-      "weaponDamagePer": 10,
-      "rangedDamagePer": -10
+      "rangedDamagePer": -10,
+      "weaponDamagePer": 10
     },
     "weaponEffect": {
       "cost": 5,
@@ -28771,8 +28658,8 @@
       "earthDamage": 12,
       "earthResistPer": 10,
       "lock": 7,
-      "weaponDamagePer": 10,
-      "rangedDamagePer": -10
+      "rangedDamagePer": -10,
+      "weaponDamagePer": 10
     },
     "weaponEffect": {
       "cost": 5,
@@ -28813,8 +28700,8 @@
       "airDamage": 4,
       "neutralResistPer": 10,
       "lock": 7,
-      "weaponDamagePer": 10,
-      "rangedDamagePer": -10
+      "rangedDamagePer": -10,
+      "weaponDamagePer": 10
     },
     "weaponEffect": {
       "cost": 5,
@@ -28930,8 +28817,8 @@
       "neutralResist": 15,
       "lock": 10,
       "dodge": -20,
-      "weaponDamagePer": 10,
-      "rangedDamagePer": -15
+      "rangedDamagePer": -15,
+      "weaponDamagePer": 10
     },
     "weaponEffect": {
       "cost": 6,
@@ -29419,30 +29306,6 @@
           "max": 18,
           "minCrit": 19,
           "maxCrit": 22
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 15,
-          "max": 18,
-          "minCrit": 19,
-          "maxCrit": 22
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 15,
-          "max": 18,
-          "minCrit": 19,
-          "maxCrit": 22
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 15,
-          "max": 18,
-          "minCrit": 19,
-          "maxCrit": 22
         }
       ]
     }
@@ -29720,44 +29583,6 @@
       "mpReduction": 4,
       "apResist": -4,
       "mpResist": -4
-    },
-    "weaponEffect": {
-      "cost": 4,
-      "critChance": 10,
-      "effects": [
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 7,
-          "max": 10,
-          "minCrit": 9,
-          "maxCrit": 12
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 7,
-          "max": 10,
-          "minCrit": 9,
-          "maxCrit": 12
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 7,
-          "max": 10,
-          "minCrit": 9,
-          "maxCrit": 12
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 7,
-          "max": 10,
-          "minCrit": 9,
-          "maxCrit": 12
-        }
-      ]
     }
   },
   "EH": {
@@ -30098,24 +29923,6 @@
       "agility": 40,
       "wisdom": 10,
       "heal": 7
-    },
-    "weaponEffect": {
-      "cost": 4,
-      "critChance": 0,
-      "effects": [
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 8,
-          "max": 12
-        },
-        {
-          "type": "heal",
-          "element": "fire",
-          "min": 8,
-          "max": 12
-        }
-      ]
     }
   },
   "L9": {
@@ -30643,9 +30450,9 @@
       "neutralResistPer": 9,
       "fireResistPer": 12,
       "waterResistPer": -3,
+      "waterResist": -11,
       "dodge": 12,
-      "pushbackDamage": 30,
-      "waterResist": -11
+      "pushbackDamage": 30
     },
     "weaponEffect": {
       "cost": 6,
@@ -31081,8 +30888,8 @@
       "neutralResistPer": 4,
       "earthResistPer": 4,
       "fireResistPer": 4,
-      "criticalResist": 15,
-      "pushbackDamage": 20
+      "pushbackDamage": 20,
+      "criticalResist": 15
     },
     "weaponEffect": {
       "cost": 3,
@@ -31639,11 +31446,11 @@
         "es": "Orden del Trueno"
       },
       "description": {
-        "fr": "Ordre du Tonnerre :\n• À chaque fin de tour, le porteur donne 1 PM et 40 Dommages Poussée pendant 1 tour à tous les alliés dans sa ligne de vue (cumulable 1 fois).\n• Lorsqu'un combattant allié meurt, le porteur augmente les dommages finaux de tous les autres de 4% jusqu'à la fin du combat (cumulable 2 fois).\n• Les effets sont retirés à la mort du porteur.",
-        "en": "Order of Thunder:\n• At the end of each turn, the bearer gives 1 MP and 40 Pushback Damage to all allies in their line of sight for 1 turn (stackable 1 time).\n• When an allied fighter dies, the bearer increases the final damage of all others by 4% until the end of the fight (stackable 2 times).\n• The effects are removed when the bearer dies.",
-        "pt": "Ordem do Trovão:\n• No fim de cada turno, o portador concede 1 PM e 40 danos de empurrão durante 1 turno a todos os aliados em sua linha de visão (acumula até 1 vez).\n• Quando um combatente aliado morre, o portador aumenta os danos finais de todos os outros em 4% até o fim do combate (acumula até 2 vezes).\n• Os efeitos são retirados quando o portador morre.",
-        "de": "Orden des Donners:\n• Am Ende jeder Runde gewährt der Träger allen Verbündeten in seiner Sichtlinie 1 Runde lang 1 BP und 40 Schubsschaden (1-mal kumulierbar).\n• Wenn ein verbündeter Kämpfer stirbt, erhöht der Träger den Endschaden aller anderen bis zum Ende des Kampfes um 4 % (2-mal kumulierbar).\n• Die Effekte werden aufgehoben, wenn der Träger stirbt.",
-        "es": "Orden del Trueno:\n• Al final de cada turno, el portador da 1 PM y 40 de daños de empuje durante 1 turno a todos los aliados en su línea de visión (acumulable 1 vez).\n• Cuando muere un luchador aliado, el portador aumenta los daños finales de todos los demás en un 4% hasta el final del combate (acumulable 2 veces).\n• Los efectos se eliminan al morir el portador."
+        "fr": "{{spell,31859,1::Ordre du Tonnerre}} :\n• Le porteur gagne 6 Dommages Poussée pendant 2 tours pour chaque PM qu'il utilise.\n• À chaque fin de tour, le porteur donne 1 PM pendant 1 tour à tous les alliés dans sa ligne de vue (cumulable 1 fois).",
+        "en": "{{spell,31859,1::Order of Thunder}}:\n• The bearer gains 6 Pushback Damage for 2 turns for each MP they use.\n• At the end of each turn, the bearer gives 1 MP to all allies in their line of sight for 1 turn (stackable 1 time).",
+        "pt": "{{spell,31859,1::Ordem do Trovão}}:\n• O portador ganha 6 de danos de empurrão durante 2 turnos para cada PM que usa.\n• No fim de cada turno, o portador concede 1 PM durante 1 turno a todos os aliados em sua linha de visão (acumula 1 vez).",
+        "de": "{{spell,31859,1::Orden des Donners}}:\n• Der Träger erhält 2 Runden lang für jeden von ihm verwendeten BP 6 Schubsschaden.\n• Am Ende jeder Runde gewährt der Träger allen Verbündeten in seiner Sichtlinie 1 Runde lang 1 BP (1-mal kumulierbar).",
+        "es": "{{spell,31859,1::Orden del Trueno}}:\n• El portador gana 6 de daños de empuje durante 2 turnos por cada PM que utiliza.\n• Al final de cada turno, el portador da 1 PM durante 1 turno a todos los aliados en su línea de visión (acumulable 1 vez)."
       }
     }
   },
@@ -31711,11 +31518,11 @@
         "es": "Juicio de Thanatena"
       },
       "description": {
-        "fr": "Jugement de Thanatena :\n• À chaque début de tour, le porteur érode et augmente les dommages subis par tout le monde de 4% pendant 1 tour (cumulable 1 fois).\n• Lorsqu'il achève un ennemi, il est soigné de 20% de sa vie et gagne 10% de dommages finaux pendant 1 tour. Les soins sont de 5% de sa vie si c'est une invocation.",
-        "en": "Thanatena's Judgement:\n• At the start of each turn, the bearer erodes and increases damage suffered by everyone by 4% for 1 turn (stackable 1 time).\n• When they finish off an enemy, they are healed for 20% of their health and gain 10% final damage for 1 turn. Healing is 5% of their health if it is a summons.",
-        "pt": "Julgamento de Tanatena:\n• No começo de cada turno, o portador erode e aumenta os danos sofridos por todo mundo em 4% durante 1 turno (acumula 1 vez).\n• Ao derrotar um inimigo, ele cura 20% da própria vida e ganha 10% de danos finais durante 1 turno. As curas são de 5% da vida dele se for uma invocação.",
-        "de": "Thanatenas Urteil:\n• Zu Beginn jeder Runde erodiert der Träger alle und erhöht den von ihnen erlittenen Schaden 1 Runde lang um 4 % (1-mal kumulierbar).\n• Wenn er einen Gegner besiegt, wird er um 20 % seiner LP geheilt und sein Endschaden erhöht sich 1 Runde lang um 10 %. Wenn es sich um eine Beschwörung handelt, wird sie um 5 % ihrer LP geheilt.",
-        "es": "Juicio de Thanatena:\n• Al inicio de cada turno, el portador erosiona y aumenta los daños recibidos por todos en un 4% durante 1 turno (acumulable 1 vez).\n• Cuando remata a un enemigo, se cura un 20% de su vida y gana un 10% de daños finales durante 1 turno. Cuando se trata de una invocación, las curas son del 5% de su vida."
+        "fr": "{{spell,31860,1::Jugement de Thanatena}} :\n• À chaque début de tour, le porteur érode et augmente les dommages subis par tout le monde de 4% pendant 1 tour (cumulable 1 fois).\n• Lorsqu'il achève un ennemi, il est soigné de 20% de sa vie et gagne 10% de dommages finaux pendant 1 tour. Les soins sont de 5% de sa vie si c'est une invocation.",
+        "en": "{{spell,31860,1::Thanatena's Judgement}}:\n• At the start of each turn, the bearer erodes and increases damage suffered by everyone by 4% for 1 turn (stackable 1 time).\n• When they finish off an enemy, they are healed for 20% of their health and gain 10% final damage for 1 turn. Healing is 5% of their health if it is a summons.",
+        "pt": "{{spell,31860,1::Julgamento de Tanatena}}:\n• No começo de cada turno, o portador erode e aumenta os danos sofridos por todo mundo em 4% durante 1 turno (acumula até 1 vez).\n• Ao derrotar um inimigo, ele cura 20% da própria vida e ganha 10% de danos finais durante 1 turno. As curas são de 5% da vida dele se for uma invocação.",
+        "de": "{{spell,31860,1::Thanatenas Urteil}}:\n• Zu Beginn jeder Runde erodiert der Träger alle und erhöht den von ihnen erlittenen Schaden 1 Runde lang um 4 % (1-mal kumulierbar).\n• Wenn er einen Gegner besiegt, wird er um 20 % seiner LP geheilt und sein Endschaden erhöht sich 1 Runde lang um 10 %. Wenn es sich um eine Beschwörung handelt, wird sie um 5 % ihrer LP geheilt.",
+        "es": "{{spell,31860,1::Juicio de Thanatena}}:\n• Al principio de cada turno, el portador erosiona y aumenta los daños que sufra todo el mundo un 4% durante 1 turno (acumulable 1 vez).\n• Cuando remata a un enemigo, se cura un 20% de su vida y gana un 10% de daños finales durante 1 turno. Las curas son del 5% de su vida si es una invocación."
       }
     }
   },
@@ -31736,7 +31543,7 @@
     "stats": {
       "vitality": 500,
       "wisdom": 50,
-      "power": 80,
+      "power": 100,
       "criticalChance": 4,
       "initiative": 500,
       "earthResistPer": 5,
@@ -31744,8 +31551,8 @@
       "neutralResistPer": -10,
       "lock": 15,
       "apResist": 15,
-      "criticalResist": -20,
-      "pushbackDamage": 20
+      "pushbackDamage": 30,
+      "criticalResist": -20
     },
     "weaponEffect": {
       "cost": 4,
@@ -31776,11 +31583,11 @@
         "es": "Fervor de la Ciudad Blanca"
       },
       "description": {
-        "fr": "Ferveur de la Cité Blanche :\n• À chaque début de tour, le porteur et ses alliés gagnent 1% de résistance pendant 1 tour pour chaque combattant ennemi en vie (cumulable 4 fois).",
-        "en": "Fervour of the White City:\n• At the start of each turn, the bearer and their allies gain 1% Resistance for 1 turn for each enemy fighter alive (stackable 4 times).",
-        "pt": "Fervor da Cidade Branca:\n• No começo de cada turno, o portador e seus aliados ganham 1% de resistência durante 1 turno para cada combatente inimigo vivo (acumula até 4 vezes).",
-        "de": "Eifer der Weißen Stadt:\n• Zu Beginn jeder Runde erhöht sich die Resistenz des Trägers und seiner Verbündeten 1 Runde lang um 1 % pro am Leben befindlichem gegnerischen Kämpfer (4-mal kumulierbar).",
-        "es": "Fervor de la Ciudad Blanca:\n• Al inicio de cada turno, el portador y sus aliados ganan un 1% de resistencia durante 1 turno por cada luchador enemigo vivo (acumulable hasta 4 veces)."
+        "fr": "{{spell,31880,1::Ferveur de la Cité Blanche}} :\n• À chaque début de tour, le porteur et ses alliés gagnent 1% de résistance pendant 1 tour pour chaque combattant ennemi en vie (cumulable 4 fois).",
+        "en": "{{spell,31880,1::Fervour of the White City}}:\n• At the start of each turn, the bearer and their allies gain 1% Resistance for 1 turn for each enemy fighter alive (stackable 4 times).",
+        "pt": "{{spell,31880,1::Fervor da Cidade Branca}}:\n• No começo de cada turno, o portador e seus aliados ganham 1% de resistência durante 1 turno para cada combatente inimigo vivo (acumula até 4 vezes).",
+        "de": "{{spell,31880,1::Eifer der Weißen Stadt}}:\n• Zu Beginn jeder Runde erhöht sich die Resistenz des Trägers und seiner Verbündeten 1 Runde lang um 1 % pro am Leben befindlichem gegnerischen Kämpfer (4-mal kumulierbar).",
+        "es": "{{spell,31880,1::Fervor de la Ciudad Blanca}}:\n• Al inicio de cada turno, el portador y sus aliados ganan un 1% de resistencia durante 1 turno por cada luchador enemigo vivo (acumulable hasta 4 veces)."
       }
     }
   },
@@ -32903,6 +32710,608 @@
           "element": "pull",
           "min": 1,
           "max": 0
+        }
+      ]
+    }
+  },
+  "Ye": {
+    "id": "Ye",
+    "idDofusDB": 34695,
+    "idDofusBook": 34695,
+    "name": {
+      "fr": "Rame grisée",
+      "en": "Greyed Oar",
+      "pt": "Remo Cinza",
+      "de": "Vergrautes Ruder",
+      "es": "Remo grisáceo"
+    },
+    "level": 3,
+    "panoply": "8v",
+    "category": "weapon",
+    "subCategory": "shovel",
+    "stats": {
+      "power": 10
+    },
+    "weaponEffect": {
+      "cost": 3,
+      "critChance": 20,
+      "effects": [
+        {
+          "type": "steal",
+          "element": "bestElem",
+          "min": 4,
+          "max": 6,
+          "minCrit": 14,
+          "maxCrit": 16
+        }
+      ]
+    }
+  },
+  "Y9": {
+    "id": "Y9",
+    "idDofusDB": 34721,
+    "idDofusBook": 34721,
+    "name": {
+      "fr": "Marteau Charbosaure",
+      "en": "Charcosaur Hammer",
+      "pt": "Martelo Carvossauro",
+      "de": "Kohlensaurier-Hammer",
+      "es": "Martillo de carbosaurio"
+    },
+    "level": 15,
+    "panoply": "8t",
+    "category": "weapon",
+    "subCategory": "hammer",
+    "stats": {
+      "vitality": 10,
+      "power": 15,
+      "initiative": 100,
+      "fireResistPer": 3,
+      "waterResistPer": -3
+    },
+    "weaponEffect": {
+      "cost": 5,
+      "critChance": 40,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "fire",
+          "min": 30,
+          "max": 36,
+          "minCrit": 35,
+          "maxCrit": 41
+        },
+        {
+          "type": "damage",
+          "element": "fire",
+          "min": 9,
+          "max": 11,
+          "minCrit": 14,
+          "maxCrit": 16
+        }
+      ]
+    }
+  },
+  "XX": {
+    "id": "XX",
+    "idDofusDB": 34724,
+    "idDofusBook": 34724,
+    "name": {
+      "fr": "Chakrams Zéphyvernes",
+      "en": "Zephyvern Chakrams",
+      "pt": "Chakrams Zefiverns",
+      "de": "Tatzephyrwurm-Chakrams",
+      "es": "Chakrams de cefiverno"
+    },
+    "level": 20,
+    "panoply": "8r",
+    "category": "weapon",
+    "subCategory": "dagger",
+    "stats": {
+      "vitality": 15,
+      "power": 20,
+      "airResistPer": 3,
+      "earthResistPer": -3,
+      "dodge": 4
+    },
+    "weaponEffect": {
+      "cost": 3,
+      "critChance": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "air",
+          "min": 6,
+          "max": 7,
+          "minCrit": 16,
+          "maxCrit": 17
+        },
+        {
+          "type": "steal",
+          "element": "air",
+          "min": 6,
+          "max": 7,
+          "minCrit": 16,
+          "maxCrit": 17
+        }
+      ]
+    }
+  },
+  "XY": {
+    "id": "XY",
+    "idDofusDB": 34727,
+    "idDofusBook": 34727,
+    "name": {
+      "fr": "Hache Mandragon",
+      "en": "Salamandrake Axe",
+      "pt": "Machado Mandragão",
+      "de": "Drachaunen-Axt",
+      "es": "Hacha de mandragón"
+    },
+    "level": 25,
+    "panoply": "8q",
+    "category": "weapon",
+    "subCategory": "axe",
+    "stats": {
+      "vitality": 20,
+      "power": 25,
+      "earthResistPer": 3,
+      "airResistPer": -3,
+      "lock": 4
+    },
+    "weaponEffect": {
+      "cost": 5,
+      "critChance": 30,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "earth",
+          "min": 42,
+          "max": 48,
+          "minCrit": 62,
+          "maxCrit": 68
+        }
+      ]
+    }
+  },
+  "Y0": {
+    "id": "Y0",
+    "idDofusDB": 34730,
+    "idDofusBook": 34730,
+    "name": {
+      "fr": "Glaive Prismantique",
+      "en": "Prismancient Blade",
+      "pt": "Gládio Prismantigo",
+      "de": "Prismantisches Schwert",
+      "es": "Jabalina prismántica"
+    },
+    "level": 35,
+    "panoply": "8s",
+    "category": "weapon",
+    "subCategory": "sword",
+    "stats": {
+      "vitality": 40,
+      "wisdom": 15,
+      "power": 30
+    },
+    "weaponEffect": {
+      "cost": 4,
+      "critChance": 15,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "earth",
+          "min": 6,
+          "max": 7,
+          "minCrit": 12,
+          "maxCrit": 13
+        },
+        {
+          "type": "damage",
+          "element": "fire",
+          "min": 6,
+          "max": 7,
+          "minCrit": 12,
+          "maxCrit": 13
+        },
+        {
+          "type": "damage",
+          "element": "water",
+          "min": 6,
+          "max": 7,
+          "minCrit": 12,
+          "maxCrit": 13
+        },
+        {
+          "type": "damage",
+          "element": "air",
+          "min": 6,
+          "max": 7,
+          "minCrit": 12,
+          "maxCrit": 13
+        }
+      ]
+    }
+  },
+  "Y1": {
+    "id": "Y1",
+    "idDofusDB": 34733,
+    "idDofusBook": 34733,
+    "name": {
+      "fr": "Faux d'Ombrâme",
+      "en": "Umbranima Scythe",
+      "pt": "Foice de Sombralma",
+      "de": "Sense der Schattenseele",
+      "es": "Guadaña de sombralma"
+    },
+    "level": 30,
+    "panoply": "8C",
+    "category": "weapon",
+    "subCategory": "scythe",
+    "stats": {
+      "vitality": 25,
+      "power": 15,
+      "damage": 4,
+      "neutralResistPer": 4,
+      "earthResist": -4,
+      "fireResist": -4,
+      "waterResist": -4,
+      "airResist": -4
+    },
+    "weaponEffect": {
+      "cost": 4,
+      "critChance": 0,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "neutral",
+          "min": 26,
+          "max": 27
+        },
+        {
+          "type": "steal",
+          "element": "neutral",
+          "min": 16,
+          "max": 17
+        }
+      ]
+    }
+  },
+  "Yc": {
+    "id": "Yc",
+    "idDofusDB": 34736,
+    "idDofusBook": 34736,
+    "name": {
+      "fr": "Lance Thalassydre",
+      "en": "Hydragon Lance",
+      "pt": "Lança Talassidra",
+      "de": "Wasserhydra-Wurfspeer",
+      "es": "Lanza de hídrada"
+    },
+    "level": 40,
+    "panoply": "8u",
+    "category": "weapon",
+    "subCategory": "lance",
+    "stats": {
+      "vitality": 50,
+      "power": 25,
+      "waterResistPer": 3,
+      "fireResistPer": -3
+    },
+    "weaponEffect": {
+      "cost": 4,
+      "critChance": 15,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "water",
+          "min": 26,
+          "max": 37,
+          "minCrit": 41,
+          "maxCrit": 52
+        }
+      ]
+    }
+  },
+  "XG": {
+    "id": "XG",
+    "idDofusDB": 34739,
+    "idDofusBook": 34739,
+    "name": {
+      "fr": "Marteau de Guira",
+      "en": "Guira Hammer",
+      "pt": "Martelo de Guira",
+      "de": "Guiras Hammer",
+      "es": "Martillo de Guira"
+    },
+    "level": 200,
+    "panoply": "8w",
+    "category": "weapon",
+    "subCategory": "hammer",
+    "stats": {
+      "vitality": 400,
+      "intelligence": 50,
+      "wisdom": 40,
+      "power": 50,
+      "criticalChance": 6,
+      "fireDamage": 18,
+      "prospecting": 20,
+      "fireResistPer": 12,
+      "apResist": 15,
+      "mpResist": -15
+    },
+    "weaponEffect": {
+      "cost": 5,
+      "critChance": 15,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "neutral",
+          "min": 42,
+          "max": 47,
+          "minCrit": 45,
+          "maxCrit": 50
+        },
+        {
+          "type": "damage",
+          "element": "neutral",
+          "min": 6,
+          "max": 7,
+          "minCrit": 9,
+          "maxCrit": 10
+        }
+      ]
+    }
+  },
+  "XJ": {
+    "id": "XJ",
+    "idDofusDB": 34742,
+    "idDofusBook": 34742,
+    "name": {
+      "fr": "Chakrams d'Elil",
+      "en": "Elil Chakrams",
+      "pt": "Chakrams de Elil",
+      "de": "Elils Chakrams",
+      "es": "Chakrams de Elil"
+    },
+    "level": 200,
+    "panoply": "8x",
+    "category": "weapon",
+    "subCategory": "dagger",
+    "stats": {
+      "vitality": 500,
+      "agility": 40,
+      "wisdom": 40,
+      "power": 40,
+      "criticalChance": 3,
+      "airDamage": 20,
+      "prospecting": 20,
+      "airResistPer": 12,
+      "lock": 15,
+      "dodge": -15
+    },
+    "weaponEffect": {
+      "cost": 3,
+      "critChance": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "neutral",
+          "min": 6,
+          "max": 8,
+          "minCrit": 12,
+          "maxCrit": 14
+        },
+        {
+          "type": "steal",
+          "element": "neutral",
+          "min": 14,
+          "max": 16,
+          "minCrit": 20,
+          "maxCrit": 22
+        }
+      ]
+    }
+  },
+  "XM": {
+    "id": "XM",
+    "idDofusDB": 34745,
+    "idDofusBook": 34745,
+    "name": {
+      "fr": "Hache de Ninma",
+      "en": "Ninma Axe",
+      "pt": "Machado de Ninma",
+      "de": "Ninmas Axt",
+      "es": "Hacha de Ninma"
+    },
+    "level": 200,
+    "panoply": "8y",
+    "category": "weapon",
+    "subCategory": "axe",
+    "stats": {
+      "vitality": 450,
+      "strength": 50,
+      "wisdom": 40,
+      "power": 50,
+      "criticalChance": 3,
+      "earthDamage": 18,
+      "prospecting": 20,
+      "earthResistPer": 12,
+      "dodge": 15,
+      "lock": -15
+    },
+    "weaponEffect": {
+      "cost": 5,
+      "critChance": 15,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "neutral",
+          "min": 51,
+          "max": 62,
+          "minCrit": 61,
+          "maxCrit": 72
+        }
+      ]
+    }
+  },
+  "XP": {
+    "id": "XP",
+    "idDofusDB": 34748,
+    "idDofusBook": 34748,
+    "name": {
+      "fr": "Glaive d'Utu",
+      "en": "Utu Blade",
+      "pt": "Gládio de Utu",
+      "de": "Utus Schwert",
+      "es": "Jabalina de Utu"
+    },
+    "level": 200,
+    "panoply": "8z",
+    "category": "weapon",
+    "subCategory": "sword",
+    "stats": {
+      "vitality": 400,
+      "wisdom": 50,
+      "power": 70,
+      "range": 1,
+      "earthDamage": 15,
+      "fireDamage": 15,
+      "waterDamage": 15,
+      "airDamage": 15,
+      "prospecting": 15,
+      "neutralResistPer": 4,
+      "earthResistPer": 4,
+      "fireResistPer": 4,
+      "waterResistPer": 4,
+      "airResistPer": 4,
+      "summon": -1
+    },
+    "weaponEffect": {
+      "cost": 4,
+      "critChance": 15,
+      "effects": [
+        {
+          "type": "steal",
+          "element": "earth",
+          "min": 7,
+          "max": 9,
+          "minCrit": 10,
+          "maxCrit": 12
+        },
+        {
+          "type": "steal",
+          "element": "fire",
+          "min": 7,
+          "max": 9,
+          "minCrit": 10,
+          "maxCrit": 12
+        },
+        {
+          "type": "steal",
+          "element": "water",
+          "min": 7,
+          "max": 9,
+          "minCrit": 10,
+          "maxCrit": 12
+        },
+        {
+          "type": "steal",
+          "element": "air",
+          "min": 7,
+          "max": 9,
+          "minCrit": 10,
+          "maxCrit": 12
+        }
+      ]
+    }
+  },
+  "XS": {
+    "id": "XS",
+    "idDofusDB": 34751,
+    "idDofusBook": 34751,
+    "name": {
+      "fr": "Faux d'Eresh",
+      "en": "Eresh Scythe",
+      "pt": "Foice de Eresh",
+      "de": "Ereshs Sense",
+      "es": "Guadaña de Eresh"
+    },
+    "level": 200,
+    "panoply": "8A",
+    "category": "weapon",
+    "subCategory": "scythe",
+    "stats": {
+      "vitality": 400,
+      "wisdom": 40,
+      "range": -1,
+      "summon": 1,
+      "damage": 13,
+      "prospecting": 25,
+      "neutralResistPer": 15,
+      "dodge": 20,
+      "criticalResist": 20,
+      "pushbackResist": 20,
+      "meleeDamagePer": 4,
+      "rangedDamagePer": 4
+    },
+    "weaponEffect": {
+      "cost": 5,
+      "critChance": 0,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "neutral",
+          "min": 36,
+          "max": 37
+        },
+        {
+          "type": "steal",
+          "element": "neutral",
+          "min": 26,
+          "max": 27
+        }
+      ]
+    }
+  },
+  "XV": {
+    "id": "XV",
+    "idDofusDB": 34754,
+    "idDofusBook": 34754,
+    "name": {
+      "fr": "Lance de Tiama",
+      "en": "Tiama Lance",
+      "pt": "Lança de Tiama",
+      "de": "Tiamas Lanze",
+      "es": "Lanza de Tiama"
+    },
+    "level": 200,
+    "panoply": "8B",
+    "category": "weapon",
+    "subCategory": "lance",
+    "stats": {
+      "vitality": 400,
+      "chance": 40,
+      "wisdom": 40,
+      "power": 40,
+      "criticalChance": 7,
+      "waterDamage": 20,
+      "prospecting": 15,
+      "waterResistPer": 12,
+      "apResist": -15,
+      "mpResist": 15
+    },
+    "weaponEffect": {
+      "cost": 4,
+      "critChance": 10,
+      "effects": [
+        {
+          "type": "damage",
+          "element": "neutral",
+          "min": 31,
+          "max": 37,
+          "minCrit": 46,
+          "maxCrit": 52
         }
       ]
     }

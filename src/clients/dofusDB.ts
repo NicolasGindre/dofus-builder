@@ -341,7 +341,7 @@ function translateStat(dofusDbStat: StatResp): number {
 }
 
 const validCriterions: Record<string, StatKey | "panopliesBonus"> = {
-    Pk: "panopliesBonus",
+    pk: "panopliesBonus",
     CP: "ap",
     CM: "mp",
     CS: "strength",
